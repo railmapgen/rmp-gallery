@@ -44,8 +44,15 @@ jobs:
         with:
           firefox-version: latest
 
-      - name: Install Noto CJK fonts
-        run: sudo apt install -y fonts-noto-cjk
+      - name: Install global fallback fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            fonts-noto-cjk \
+            fonts-noto-core \
+            fonts-noto-color-emoji \
+            fonts-babelstone-han \
+            fonts-unifont
 
       - name: Make metadata and SVG
         run: node --loader ts-node/esm ./issuebot.ts
@@ -59,7 +66,7 @@ jobs:
 
       - name: Download resvg
         run: |
-          wget https://github.com/linebender/resvg/releases/download/v0.45.1/resvg-linux-x86_64.tar.gz
+          wget https://github.com/linebender/resvg/releases/download/v0.50.0/resvg-linux-x86_64.tar.gz
           tar -xzf resvg-linux-x86_64.tar.gz
           chmod +x resvg
         working-directory: scripts
@@ -78,15 +85,97 @@ jobs:
           repository: railmapgen/railmapgen.github.io
           path: rmt
 
-      - name: Copy fonts
+      - name: Prepare fonts
         run: |
-          mkdir -p fonts
-          cp -r ../rmp/public/fonts/* ./fonts/
-          cp ../rmt/public/fonts/*.ttf ./fonts/
-          echo "Copy system Noto CJK fonts for fallback"
-          sudo find /usr/share/fonts -name "NotoSans*.ttf" -o -name "NotoSansCJK*.ttc" -o -name "NotoSerif*.ttf" -o -name "NotoSerifCJK*.ttc" | xargs -I {} sudo cp {} ./fonts/ || true
+          # Pitfall 1 (resvg fallback selection order & loose style matching):
+          # resvg's default fallback selector scans fontdb.faces() linearly in insertion order
+          # and picks the first face containing the missing glyph whose style, weight, and
+          # stretch do not ALL differ from the base font (&& instead of ||). Because almost
+          # every font has Normal stretch, dumping all fonts into one flat directory (or
+          # loading system fonts directly) causes non-deterministic fallback to Bold, Italic,
+          # Serif, Noto Nastaliq Urdu, or Unifont sample faces depending on filesystem order.
+          #
+          # Solution: Keep --skip-system-fonts and split fonts into prioritized directories
+          # passed via ordered --use-fonts-dir flags. Explicit font-family / font-weight
+          # queries still search all loaded faces across every directory, while missing-glyph
+          # fallback deterministically prefers clean Regular sans-serif faces first and only
+          # reaches BabelStone Han / GNU Unifont as a last resort.
+          mkdir -p \
+            fonts/01-primary \
+            fonts/02-noto-sans-scripts \
+            fonts/03-noto-other-regular \
+            fonts/04-emoji \
+            fonts/05-rmp-and-styles \
+            fonts/06-last-resort
+
+          # 01: Primary Regular CJK + Latin/Cyrillic/Greek sans-serif fallback
+          find /usr/share/fonts -type f \( \
+            -name "NotoSansCJK-Regular.ttc" \
+            -o -name "NotoSans-Regular.ttf" \
+          \) -exec cp {} fonts/01-primary/ \;
+
+          # 02: Remaining Noto Sans Regular fonts (100+ scripts, symbols, math; skip Display/Mono/Condensed)
+          find /usr/share/fonts -type f -name "NotoSans*-Regular.ttf" \
+            ! -name "NotoSans-Regular.ttf" \
+            ! -name "*Display*" ! -name "*Mono*" ! -name "*Condensed*" \
+            -exec cp {} fonts/02-noto-sans-scripts/ \;
+
+          # 03: Regular Noto fonts for scripts without a Sans variant (e.g. Tibetan) + Serif/Mono
+          find /usr/share/fonts -type f \( \
+            -name "NotoSerif*-Regular.ttf" \
+            -o -name "NotoSerifCJK-Regular.ttc" \
+            -o -name "NotoMusic-Regular.ttf" \
+            -o -name "NotoSansMono-Regular.ttf" \
+            -o -name "NotoNaskh*-Regular.ttf" \
+            -o -name "NotoKufi*-Regular.ttf" \
+            -o -name "NotoTraditionalNushu-Regular.ttf" \
+          \) ! -name "*Display*" ! -name "*Nastaliq*" ! -name "*Slanted*" \
+            -exec cp {} fonts/03-noto-other-regular/ \;
+
+          # 04: Color Emoji (placed after NotoSansSymbols2 so transit symbols like ♿/✈ stay monochrome vectors)
+          find /usr/share/fonts -type f -name "NotoColorEmoji.ttf" \
+            -exec cp {} fonts/04-emoji/ \;
+
+          # 05: RMP/RMT custom metro fonts + Bold/Italic Noto weights (resolved via explicit font-family/weight queries)
+          cp -r ../rmp/public/fonts/* fonts/05-rmp-and-styles/
+          cp ../rmt/public/fonts/*.ttf fonts/05-rmp-and-styles/
+          find /usr/share/fonts -type f \( \
+            -name "NotoSansCJK-Bold.ttc" \
+            -o -name "NotoSerifCJK-Bold.ttc" \
+            -o -name "NotoSans*-Bold.ttf" \
+            -o -name "NotoSans*-Italic.ttf" \
+            -o -name "NotoSans*-BoldItalic.ttf" \
+            -o -name "NotoSerif*-Bold.ttf" \
+            -o -name "NotoSerif*-Italic.ttf" \
+            -o -name "NotoSerif*-BoldItalic.ttf" \
+          \) ! -name "*Display*" ! -name "*Condensed*" ! -name "*Nastaliq*" ! -name "*Slanted*" \
+            -exec cp {} fonts/05-rmp-and-styles/ \;
+
+          # 06: Rare CJK Extensions (BabelStone Han) + full BMP/SMP safety net (GNU Unifont, excluding sample/CSUR)
+          find /usr/share/fonts -type f \( \
+            -name "BabelStoneHan*.ttf" \
+            -o -name "unifont.otf" \
+            -o -name "unifont_upper.otf" \
+            -o -name "unifont_jp.otf" \
+          \) -exec cp {} fonts/06-last-resort/ \;
+
+          echo "Font counts per tier:"
+          for dir in fonts/*; do
+            echo "  $dir: $(find "$dir" -maxdepth 1 -type f | wc -l) files"
+          done
           echo "List fonts:"
-          ./resvg --skip-system-fonts --use-fonts-dir fonts --list-fonts
+          ./resvg --skip-system-fonts \
+            --use-fonts-dir fonts/01-primary \
+            --use-fonts-dir fonts/02-noto-sans-scripts \
+            --use-fonts-dir fonts/03-noto-other-regular \
+            --use-fonts-dir fonts/04-emoji \
+            --use-fonts-dir fonts/05-rmp-and-styles \
+            --use-fonts-dir fonts/06-last-resort \
+            --font-family "Noto Sans CJK SC" \
+            --sans-serif-family "Noto Sans CJK SC" \
+            --serif-family "Noto Serif CJK SC" \
+            --monospace-family "Noto Sans Mono CJK SC" \
+            --list-fonts
         working-directory: scripts
 
       - name: Workaround for postscript font name
@@ -98,7 +187,27 @@ jobs:
         run: |
           SVG_FILE=$(ls $HOME/Downloads/RMP_*.svg | head -n 1)
           CITY_NAME=$(basename "$SVG_FILE" .svg | sed 's/RMP_//')
-          ./resvg --skip-system-fonts --use-fonts-dir fonts --sans-serif-family "Noto Sans CJK SC" --background white -z 2 "$SVG_FILE" "$HOME/Downloads/${CITY_NAME}.png"
+          # Pitfall 1: Load font directories strictly in fallback priority order (01 -> 06) so
+          # resvg's linear fallback scan selects clean Regular sans-serif faces before Serif,
+          # Emoji, Bold/Italic, or last-resort Unifont faces.
+          # Pitfall 2 (missing generic family defaults under --skip-system-fonts):
+          # resvg defaults --font-family and --serif-family to "Times New Roman" and
+          # --monospace-family to "Courier New". Under --skip-system-fonts those fonts are
+          # absent, so text nodes without an explicit font-family (or falling back to serif /
+          # monospace) fail font matching and are silently dropped. Explicitly map all four
+          # generic families to loaded Noto CJK faces.
+          ./resvg --skip-system-fonts \
+            --use-fonts-dir fonts/01-primary \
+            --use-fonts-dir fonts/02-noto-sans-scripts \
+            --use-fonts-dir fonts/03-noto-other-regular \
+            --use-fonts-dir fonts/04-emoji \
+            --use-fonts-dir fonts/05-rmp-and-styles \
+            --use-fonts-dir fonts/06-last-resort \
+            --font-family "Noto Sans CJK SC" \
+            --sans-serif-family "Noto Sans CJK SC" \
+            --serif-family "Noto Serif CJK SC" \
+            --monospace-family "Noto Sans Mono CJK SC" \
+            --background white -z 2 "$SVG_FILE" "$HOME/Downloads/${CITY_NAME}.png"
           cp "$HOME/Downloads/${CITY_NAME}.png" ../public/resources/thumbnails/
         working-directory: scripts
 

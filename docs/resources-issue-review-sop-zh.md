@@ -245,6 +245,7 @@
 - 线路颜色和走向是否大致一致
 - 未开通、停运等线路是否有官方图明确标识
 - 本次提交是否实际包含了修正或新增内容，而不只是单纯调整版式布局
+- 车站节点与线路线段是否在数据结构上正确相连（确保拓扑逻辑准确）；若车站仅视觉重叠在线段上而未实际连接，直接不通过。线路标识、文字标注等其他辅助元素不作此要求
 
 同时增加一层顺序判断：
 
@@ -252,6 +253,7 @@
 - 若差异仅属于更晚变化，而当前 issue 本次修改内容本身正确，则应判定为“范围通过”
 - 只有当当前 issue 自己修改的内容就已经与官方不符时，才判定为“不通过”
 - 如果当前 issue 只是更新了布局，但没有任何修正或新增内容，则直接判定为“不通过”
+- 如果更新稿件携带了主线原本就存在的历史错误，只要本次变动部分本身准确无误，该历史错误不影响本次审核通过；但需在人工审核汇报及回复中明确提及这些既有问题
 
 定位描述要求：
 
@@ -271,7 +273,7 @@
 
 - 所有 issue 回复均使用“回复语言”一节确定的对应地区官方语言。
 - 无论通过或拒绝，issue 回复开头都必须表达与 `嗨，感谢您的支持与贡献！` 等义的内容。
-- 通过时，后续固定表达与 `您的作品已被合入并即将上线` 等义的内容。
+- 通过时，后续固定表达与 `您的作品已被合入并即将上线` 等义的内容；若发现稿件携带主线原有历史错误，需在通过回复中附注提及，但不因此拒绝合入。
 - 不通过、无效或冗余关闭时，后续直接接对应的不一致理由或关闭原因
 - 不通过时，issue 回复末尾必须另起一段，以所选语言表达与 `您可以修正此错误后，重新打开一个新的议题，并附上此议题的编号。请不要再次尝试更新此议题 :)` 等义的内容。
 - 同一用户较早议题按重复关闭时，后续直接说明该议题已被该用户更新提交的最新议题替代，并指向最新议题编号
@@ -290,6 +292,7 @@
 - 线路名称不一致
 - 非官方标识的规划线被擅自加入
 - 仅调整布局、字号、标注位置等版式表现，但没有任何实质性修正或新增
+- 车站仅视觉重叠在线段上，未与线路线段建立实际的拓扑连接
 
 ### 第 5 步：根据结论处理队列
 
@@ -542,7 +545,7 @@ gh pr list -R $repo --head $branch --state open --json number,title,url
 ```powershell
 $pr = 3483
 gh issue edit $issue -R $repo --add-label "ready for merge" --remove-label "need fixing" --remove-label "invalid content" --remove-label "invalid format" --remove-label "better version exists"
-gh pr merge $pr -R $repo --merge --delete-branch
+gh pr merge $pr -R $repo --rebase --delete-branch
 ```
 
 如果需要先留言再合并：
@@ -556,7 +559,7 @@ $commentFile = Join-Path $tmp "issue-$issue-comment.md"
 嗨，感谢您的支持与贡献！您的作品已被合入并即将上线
 '@ | Set-Content $commentFile -Encoding utf8
 gh issue comment $issue -R $repo --body-file $commentFile
-gh pr merge $pr -R $repo --merge --delete-branch
+gh pr merge $pr -R $repo --rebase --delete-branch
 ```
 
 ### 10. 不通过时准备关闭 issue
@@ -725,10 +728,13 @@ gh issue close $newer -R $repo --reason "not planned"
 - 删除 PR / 分支前必须先准备好可回显给人工确认的 `gh` 命令
 - 较早 issue 不应因为“当前官方图后来又增加了新变化”而被直接拒绝；若其本次更新范围正确，可先按范围通过
 - 如果提交仅仅改了布局、没有修正或新增内容，不予通过
+- 必须检查提交 JSON 中车站与线段的实际连接关系：所有仅视觉压在线段上、未正确相连的车站一律不通过；线路标识、文字说明等辅助元素不受此限制
+- 若本次更新携带了主线此前就存在的历史错误，只要本次改动部分准确无误，不影响审核通过，仅需在审核汇报与 issue 回复中提及
 - 每次执行最终 `gh` 处置动作前，先同步 issue 的状态标签为 `ready for merge`、`need fixing`、`invalid content`、`invalid format` 或 `better version exists` 之一
 - 同一用户在同城市、同类型更新链中重复投稿时，直接关闭其较早议题，只保留最新议题继续审核；较早议题需打上 `duplicate` 标签并指向最新议题
 - issue 回复必须使用对应城市或地区的官方语言；若有多种官方语言，选择最主要或使用人数最多的一种。中文固定文案只作为语义模板，发布前必须翻译
 - 只有审核通过且 PR 已合并的 issue 才按完成处理；其余所有 issue 关闭时必须显式使用 `--reason "not planned"`
 - 任何 merge、close、delete 动作都必须等人工明确批准
+- 合并 PR 一律使用 `--rebase`（仓库已仅允许 rebase 合并），以保留 `bot-<issue>` 原始提交的投稿者 Author 信息与 `#<issue>` 标题前缀，避免影响基于 `git shortlog` 的贡献者统计
 - 回复“不通过”时，尽可能列出所有已确认且可复核的错误点；不要为了凑数量写入不确定或无法稳定复核的问题；末尾必须追加固定的重新提交提示
 - 一旦出现“更早 issue 已完全符合官方图”，后续 issue 不再做重复审核

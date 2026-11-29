@@ -1,5 +1,182 @@
 {
     "mapEnabled": false,
+    "mapStyle": {
+        "roads": {
+            "path": {
+                "enabled": true,
+                "casingColor": "#dedbd4",
+                "color": "#dedbd4",
+                "widthScale": 1
+            },
+            "local": {
+                "enabled": true,
+                "casingColor": "#cfd39c",
+                "color": "#fbf8d0",
+                "widthScale": 1
+            },
+            "collector": {
+                "enabled": true,
+                "casingColor": "#c8cf86",
+                "color": "#f7fabf",
+                "widthScale": 1
+            },
+            "arterial": {
+                "enabled": true,
+                "casingColor": "#d8ab62",
+                "color": "#f6d19b",
+                "widthScale": 1
+            }
+        },
+        "rails": {
+            "metro": {
+                "enabled": true,
+                "color": "#4d8fd1",
+                "widthScale": 1
+            },
+            "national": {
+                "enabled": true,
+                "color": "#8f8a83",
+                "widthScale": 1
+            }
+        },
+        "labels": {
+            "enabled": true,
+            "categories": {
+                "place-major": {
+                    "enabled": true,
+                    "color": "#3a342d",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "place-medium": {
+                    "enabled": true,
+                    "color": "#4a443d",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "place-minor": {
+                    "enabled": true,
+                    "color": "#625c54",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "road-arterial": {
+                    "enabled": true,
+                    "color": "#554f48",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "road-collector": {
+                    "enabled": true,
+                    "color": "#68625a",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "building": {
+                    "enabled": true,
+                    "color": "#726c64",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-water": {
+                    "enabled": true,
+                    "color": "#477285",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-park": {
+                    "enabled": true,
+                    "color": "#4f6f45",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-grass": {
+                    "enabled": true,
+                    "color": "#5f744e",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-forest": {
+                    "enabled": true,
+                    "color": "#4f6a43",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-farmland": {
+                    "enabled": true,
+                    "color": "#746d45",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-cemetery": {
+                    "enabled": true,
+                    "color": "#5e6f58",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-residential": {
+                    "enabled": true,
+                    "color": "#625c54",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-commercial": {
+                    "enabled": true,
+                    "color": "#795a5a",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-industrial": {
+                    "enabled": true,
+                    "color": "#675d75",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-education": {
+                    "enabled": true,
+                    "color": "#715f3b",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-healthcare": {
+                    "enabled": true,
+                    "color": "#7a5661",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-airport": {
+                    "enabled": true,
+                    "color": "#3d6482",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-rail": {
+                    "enabled": true,
+                    "color": "#3f3a34",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-metro": {
+                    "enabled": true,
+                    "color": "#4d6c88",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-platform": {
+                    "enabled": true,
+                    "color": "#655f58",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-entrance": {
+                    "enabled": true,
+                    "color": "#6f8496",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                }
+            }
+        }
+    },
     "graph": {
         "options": {
             "type": "directed",
@@ -10172,134 +10349,6 @@
                         "stepFreeAccess": "none"
                     }
                 }
-            },
-            {
-                "key": "misc_node_OutnH1HAfu",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": -680.7,
-                    "y": -929.5,
-                    "type": "virtual",
-                    "virtual": {}
-                }
-            },
-            {
-                "key": "misc_node_KrD9Vm7UgI",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": -680.7,
-                    "y": -821.9,
-                    "type": "virtual",
-                    "virtual": {}
-                }
-            },
-            {
-                "key": "misc_node_-kuHKhPEWk",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": -765.15,
-                    "y": -878.55,
-                    "type": "virtual",
-                    "virtual": {}
-                }
-            },
-            {
-                "key": "misc_node_t5y9Sj0GZW",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": -590.7,
-                    "y": -878.55,
-                    "type": "virtual",
-                    "virtual": {}
-                }
-            },
-            {
-                "key": "misc_node_pOwNXLe6gB",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": -676.8,
-                    "y": -952.5,
-                    "type": "text",
-                    "text": {
-                        "content": "Consejos cálidos",
-                        "fontSize": 16,
-                        "lineHeight": 16,
-                        "textAnchor": "middle",
-                        "dominantBaseline": "middle",
-                        "language": "tube",
-                        "color": [
-                            "other",
-                            "other",
-                            "#00002b",
-                            "#fff"
-                        ],
-                        "rotate": 0,
-                        "italic": "normal",
-                        "bold": "normal",
-                        "outline": 0
-                    }
-                }
-            },
-            {
-                "key": "misc_node_Rz5FwWylGB",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": -705,
-                    "y": -890,
-                    "type": "text",
-                    "text": {
-                        "content": "",
-                        "fontSize": 16,
-                        "lineHeight": 16,
-                        "textAnchor": "middle",
-                        "dominantBaseline": "middle",
-                        "language": "en",
-                        "color": [
-                            "shanghai",
-                            "sh1",
-                            "#E3002B",
-                            "#fff"
-                        ],
-                        "rotate": 0,
-                        "italic": "normal",
-                        "bold": "normal",
-                        "outline": 0
-                    }
-                }
-            },
-            {
-                "key": "misc_node_hTqxLyvQfQ",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": -760.85,
-                    "y": -913.2,
-                    "type": "text",
-                    "text": {
-                        "content": "Línea 10\nCuzco-\nLa sección de la línea de\nNuevos Ministerios\nestá en construcción.",
-                        "fontSize": 16,
-                        "lineHeight": 16,
-                        "textAnchor": "start",
-                        "dominantBaseline": "middle",
-                        "language": "tube",
-                        "color": [
-                            "other",
-                            "other",
-                            "#00002b",
-                            "#fff"
-                        ],
-                        "rotate": 0,
-                        "italic": "normal",
-                        "bold": "normal",
-                        "outline": 0
-                    }
-                }
             }
         ],
         "edges": [
@@ -16471,10 +16520,10 @@
                         "offsetTo": 0,
                         "roundCornerFactor": 10
                     },
-                    "style": "mtr-race-days",
+                    "style": "single-color",
                     "reconcileId": "",
                     "parallelIndex": -1,
-                    "mtr-race-days": {
+                    "single-color": {
                         "color": [
                             "madrid",
                             "m10",
@@ -16498,10 +16547,10 @@
                         "offsetTo": 0,
                         "roundCornerFactor": 10
                     },
-                    "style": "mtr-race-days",
+                    "style": "single-color",
                     "reconcileId": "",
                     "parallelIndex": -1,
-                    "mtr-race-days": {
+                    "single-color": {
                         "color": [
                             "madrid",
                             "m10",
@@ -19373,298 +19422,13 @@
                     "reconcileId": "",
                     "parallelIndex": -1
                 }
-            },
-            {
-                "key": "line_34sRT5VK8d",
-                "source": "misc_node_OutnH1HAfu",
-                "target": "misc_node_-kuHKhPEWk",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "type": "perpendicular",
-                    "perpendicular": {
-                        "startFrom": "from",
-                        "offsetFrom": 0,
-                        "offsetTo": 0,
-                        "roundCornerFactor": 0
-                    },
-                    "style": "bjsubway-dotted",
-                    "bjsubway-dotted": {
-                        "color": [
-                            "other",
-                            "other",
-                            "#00002b",
-                            "#fff"
-                        ]
-                    },
-                    "reconcileId": "",
-                    "parallelIndex": 0
-                }
-            },
-            {
-                "key": "line_piZ2M89MOV",
-                "source": "misc_node_KrD9Vm7UgI",
-                "target": "misc_node_-kuHKhPEWk",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "type": "perpendicular",
-                    "perpendicular": {
-                        "startFrom": "from",
-                        "offsetFrom": 0,
-                        "offsetTo": 0,
-                        "roundCornerFactor": 0
-                    },
-                    "style": "bjsubway-dotted",
-                    "bjsubway-dotted": {
-                        "color": [
-                            "other",
-                            "other",
-                            "#00002b",
-                            "#fff"
-                        ]
-                    },
-                    "reconcileId": "",
-                    "parallelIndex": 0
-                }
-            },
-            {
-                "key": "line_DJlukV4b2e",
-                "source": "misc_node_KrD9Vm7UgI",
-                "target": "misc_node_t5y9Sj0GZW",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "type": "perpendicular",
-                    "perpendicular": {
-                        "startFrom": "from",
-                        "offsetFrom": 0,
-                        "offsetTo": 0,
-                        "roundCornerFactor": 0
-                    },
-                    "style": "bjsubway-dotted",
-                    "bjsubway-dotted": {
-                        "color": [
-                            "other",
-                            "other",
-                            "#00002b",
-                            "#fff"
-                        ]
-                    },
-                    "reconcileId": "",
-                    "parallelIndex": 0
-                }
-            },
-            {
-                "key": "line_8Wz7q-hcFT",
-                "source": "misc_node_OutnH1HAfu",
-                "target": "misc_node_t5y9Sj0GZW",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "type": "perpendicular",
-                    "perpendicular": {
-                        "startFrom": "from",
-                        "offsetFrom": 0,
-                        "offsetTo": 0,
-                        "roundCornerFactor": 0
-                    },
-                    "style": "bjsubway-dotted",
-                    "bjsubway-dotted": {
-                        "color": [
-                            "other",
-                            "other",
-                            "#00002b",
-                            "#fff"
-                        ]
-                    },
-                    "reconcileId": "",
-                    "parallelIndex": 0
-                }
             }
         ]
     },
-    "mapStyle": {
-        "roads": {
-            "path": {
-                "enabled": true,
-                "casingColor": "#dedbd4",
-                "color": "#dedbd4",
-                "widthScale": 1
-            },
-            "local": {
-                "enabled": true,
-                "casingColor": "#cfd39c",
-                "color": "#fbf8d0",
-                "widthScale": 1
-            },
-            "collector": {
-                "enabled": true,
-                "casingColor": "#c8cf86",
-                "color": "#f7fabf",
-                "widthScale": 1
-            },
-            "arterial": {
-                "enabled": true,
-                "casingColor": "#d8ab62",
-                "color": "#f6d19b",
-                "widthScale": 1
-            }
-        },
-        "rails": {
-            "metro": {
-                "enabled": true,
-                "color": "#4d8fd1",
-                "widthScale": 1
-            },
-            "national": {
-                "enabled": true,
-                "color": "#8f8a83",
-                "widthScale": 1
-            }
-        },
-        "labels": {
-            "enabled": true,
-            "categories": {
-                "place-major": {
-                    "enabled": true,
-                    "color": "#3a342d",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "place-medium": {
-                    "enabled": true,
-                    "color": "#4a443d",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "place-minor": {
-                    "enabled": true,
-                    "color": "#625c54",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "road-arterial": {
-                    "enabled": true,
-                    "color": "#554f48",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "road-collector": {
-                    "enabled": true,
-                    "color": "#68625a",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "building": {
-                    "enabled": true,
-                    "color": "#726c64",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "area-water": {
-                    "enabled": true,
-                    "color": "#477285",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "area-park": {
-                    "enabled": true,
-                    "color": "#4f6f45",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "area-grass": {
-                    "enabled": true,
-                    "color": "#5f744e",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "area-forest": {
-                    "enabled": true,
-                    "color": "#4f6a43",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "area-farmland": {
-                    "enabled": true,
-                    "color": "#746d45",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "area-cemetery": {
-                    "enabled": true,
-                    "color": "#5e6f58",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "area-residential": {
-                    "enabled": true,
-                    "color": "#625c54",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "area-commercial": {
-                    "enabled": true,
-                    "color": "#795a5a",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "area-industrial": {
-                    "enabled": true,
-                    "color": "#675d75",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "area-education": {
-                    "enabled": true,
-                    "color": "#715f3b",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "area-healthcare": {
-                    "enabled": true,
-                    "color": "#7a5661",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "transport-airport": {
-                    "enabled": true,
-                    "color": "#3d6482",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "transport-rail": {
-                    "enabled": true,
-                    "color": "#3f3a34",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "transport-metro": {
-                    "enabled": true,
-                    "color": "#4d6c88",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "transport-platform": {
-                    "enabled": true,
-                    "color": "#655f58",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                },
-                "transport-entrance": {
-                    "enabled": true,
-                    "color": "#6f8496",
-                    "strokeColor": "#f8f5ef",
-                    "sizeScale": 1
-                }
-            }
-        }
-    },
-    "svgViewBoxZoom": 180,
+    "svgViewBoxZoom": 330,
     "svgViewBoxMin": {
-        "x": -1317.3020937631454,
-        "y": -1459.0497903534147
+        "x": -1189.626880622905,
+        "y": -1426.7248489273366
     },
     "version": 81,
     "images": [

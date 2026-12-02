@@ -19,8 +19,8 @@
             "zulipContent": "Join our community on Zulip!"
         }
     },
-    "gallery":{
-        "type":{
+    "gallery": {
+        "type": {
             "realWorld": "Real World Rail Map",
             "fantasy": "Fantasy Rail Map",
             "designer": "Master node",
@@ -51,9 +51,9 @@
         "edit": "Edit",
         "expireOn": "This work will expire on: ",
         "updateHistory": "Update History",
-        "import": "You may directly use this work if your are in Rail Map Painter or Rail Map Toolkit",
-        "importedRmp": "Template {{name}} imported in Rail Map Painter.",
-        "importedDesigner": "Template {{name}} imported in RMP Designer.",
+        "import": "You may directly use this work if you are in Rail Map Painter or Rail Map Toolkit",
+        "importedRmp": "Work {{name}} imported in Rail Map Painter.",
+        "importedDesigner": "Work {{name}} imported in Rail Map Painter Designer.",
         "failed": "Failed: {{status}} {{message}}",
         "status": {
             "public": "Public",
@@ -69,7 +69,7 @@
         "justificationPlaceHolder": "The reason why you make these changes",
         "donationDate": "Donation date",
         "donation": "Donation method",
-        "donationPlaceHolder": "Open Collective/爱发电",
+        "donationPlaceHolder": "Open Collective/Afdian",
         "remainingUpdateCount": "Donation type",
         "earlyBirdIssue": "Early bird issue link (Optional, early bird donation only)",
         "earlyBirdIssuePlaceHolder": "The GitHub issue link for your early bird donation",
@@ -87,7 +87,7 @@
         "openIssue": "Copy issue body and open an issue",
         "instructionFile": "Upload the file downloaded below at the end of your new issue's body.",
         "instructionFileHint1": "Make sure to submit your issue after ",
-        "instructionFileHint2": " is disappeared.",
+        "instructionFileHint2": " disappears.",
         "download": "Download file"
     },
     "donation": {
@@ -108,22 +108,22 @@
         "terms1": "Donations are non-refundable under any circumstances.",
         "terms2": "Any payment should be for donation purposes only, and does not constitute a contract for the purchase of any products or services.",
         "terms3": "Additionally, we will add users who have donated to a whitelist that can update the gallery.",
-        "terms4": "You may use the required donation amount above from your total donation to upload and showcase one of your fantasy work. The total fantasy works multiplied by the required donation amount cannot exceed your total donation.",
+        "terms4": "You may use the required donation amount above from your total donation to upload and showcase one of your fantasy works. The total fantasy works multiplied by the required donation amount cannot exceed your total donation.",
         "terms5": "After donation and uploading the work, it can be accessed no later than 24 hours afterwards.",
         "terms6": "All provided data will be publicly available on the internet for anyone to browse. However, the ownership of the work still remains in your hands, but is still subject to the terms of the Rail Map Painter.",
         "terms7": "Links will be valid within 365 days of being added to the gallery. Donating again and re-requesting before the link expires will extend its validity until you no longer donate or re-request. After it expires, the previously obtained link may be revoked and allocated to other works.",
         "terms8": "Uploaded works must not contain any political bias, pornography, violence or infringement of intellectual property rights. Inappropriate works and links will be blocked and removed.",
-        "terms9": "We believe in a free and open internet. If you have a Uniform Resource Locator address that could be accessed by global users, you can share your work using a link with extra parameters. Make sure the server supports HTTPS and have the json work under either /rmp-gallery/resources/real_world/ or /rmp-gallery/resources/fantasy/. E.g. https://railmapgen.github.io/?app=rmp&searchParams=shanghai.railmapgen.gitlab.io will be valid as long as https://railmapgen.gitlab.io/rmp-gallery/resources/real_world/shanghai.json is valid.",
+        "terms9": "We believe in a free and open internet. If you have a Uniform Resource Locator address that could be accessed by global users, you can share your work using a link with extra parameters. Make sure the server supports HTTPS and has the JSON file under either /rmp-gallery/resources/real_world/ or /rmp-gallery/resources/fantasy/. E.g. https://railmapgen.github.io/?app=rmp&searchParams=shanghai.railmapgen.gitlab.io will be valid as long as https://railmapgen.gitlab.io/rmp-gallery/resources/real_world/shanghai.json is valid.",
         "terms10": "We have the right to interpret the terms and conditions. We reserve the right to modify, add, or remove these terms without further notice.",
-        "methodGithubAccount": "You must need a GitHub account before donation.",
+        "methodGithubAccount": "You need a GitHub account before donating.",
         "methodMessageContains": "The message should contain your GitHub username and your work's name so that we can match your donation with your GitHub issue.",
         "methodCN": "Donate in CNY via Alipay or WeChat Pay.",
-        "methodAfdianAccount": "You may donate with or without a 爱发电 account.",
+        "methodAfdianAccount": "You may donate with or without an Afdian account.",
         "methodCNMethod": "Alipay and WeChat Pay are available in this donation method.",
-        "methodCNLeaveMessage": "If you choose to donate with a 爱发电 account, please make sure the name of your 爱发电 account matches your GitHub account. If you choose to donate without a 爱发电 account, leave a message as suggested below.",
+        "methodCNLeaveMessage": "If you choose to donate with an Afdian account, please make sure the name of your Afdian account matches your GitHub account. If you choose to donate without an Afdian account, leave a message as suggested below.",
         "methodUS": "Donate in USD via PayPal or Visa card.",
         "methodOpenCollectiveAccount": "You may donate with or without an Open Collective account.",
-        "methodUSMethod": "PayPal and visa card are available in this donation method.",
+        "methodUSMethod": "PayPal and Visa card are available in this donation method.",
         "methodUSLeaveMessage": "If you choose to donate with an Open Collective account, please make sure the name of your Open Collective account matches your GitHub account. If you choose to donate without an Open Collective account, leave a public message to thekingofcity in Rail Map Toolkit is all of us section. The content of the message is suggested below.",
         "next": "Already donated? Submit your work here!"
     },

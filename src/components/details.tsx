@@ -20,6 +20,7 @@ import {
     DesignerDetails,
     DesignerDetailsResponse,
     DesignerMetadata,
+    MasterMode,
     Metadata,
     MetadataDetail,
     RMT_SERVER,
@@ -37,9 +38,26 @@ const CHN = new BroadcastChannel(RMP_GALLERY_CHANNEL_NAME);
 
 const RMP_MASTER_CHANNEL_NAME = 'RMP_MASTER_CHANNEL';
 const RMP_MASTER_CHANNEL_POST = 'MASTER_POST';
-const CHN_MASTER = new BroadcastChannel(RMP_MASTER_CHANNEL_NAME);
+const RMP_MASTER_CHANNEL_REPLACE_POST = 'MASTER_REPLACE_POST';
+
+const postMasterChannelMessage = (payload: Record<string, unknown>) => {
+    if (typeof BroadcastChannel === 'undefined') return;
+    const channel = new BroadcastChannel(RMP_MASTER_CHANNEL_NAME);
+    try {
+        channel.postMessage(payload);
+    } finally {
+        channel.close();
+    }
+};
 
 type ButtonLoadingState = 'IDLE' | 'LOADING' | 'COMPLETE';
+
+const emptyMetadata: Metadata = {
+    name: { en: '' },
+    desc: { en: '' },
+    reference: '',
+    updateHistory: [],
+};
 
 const DetailsModal = (props: {
     city: string;
@@ -47,69 +65,83 @@ const DetailsModal = (props: {
     userRole: 'USER' | 'ADMIN';
     isOpen: boolean;
     onClose: () => void;
+    masterMode?: MasterMode;
+    requestId?: string | null;
 }) => {
-    const { city, type, userRole, isOpen, onClose } = props;
+    const { city, type, userRole, isOpen, onClose, masterMode: propMasterMode, requestId: propRequestId } = props;
     const navigate = useNavigate();
     const { t, i18n } = useTranslation();
     const { rmtToken } = useRootSelector(state => state.app);
     const translateName = useTranslatedName();
 
-    const [isMasterImport, setIsMasterImport] = React.useState(false);
-    React.useEffect(() => {
-        const url = new URL(window.location.href);
-        const searchParams = url.searchParams;
-        if (searchParams.size > 0) {
-            const m = searchParams.get('master');
-            setIsMasterImport(!!m);
-        }
+    const urlFallback = React.useMemo(() => {
+        if (typeof window === 'undefined')
+            return { masterMode: 'none' as MasterMode, requestId: null as string | null };
+        const searchParams = new URL(window.location.href).searchParams;
+        const rawMaster = searchParams.get('master');
+        const masterMode: MasterMode =
+            rawMaster === 'replace'
+                ? 'replace'
+                : rawMaster && rawMaster !== 'false' && rawMaster !== '0'
+                  ? 'import'
+                  : 'none';
+        return { masterMode, requestId: searchParams.get('requestId') };
     }, []);
+    const effectiveMasterMode = propMasterMode ?? urlFallback.masterMode;
+    const effectiveRequestId = propRequestId !== undefined ? propRequestId : urlFallback.requestId;
+    const isMasterImport = effectiveMasterMode !== 'none';
 
-    const [metadata, setMetadata] = React.useState<Metadata | DesignerDetails>({
-        name: { en: '' },
-        desc: { en: '' },
-        reference: '',
-        updateHistory: [],
-    });
+    const [metadata, setMetadata] = React.useState<Metadata | DesignerDetails>(emptyMetadata);
+    const [isLoadingDetails, setIsLoadingDetails] = React.useState(false);
     const [shareState, setShareState] = React.useState<ButtonLoadingState>('IDLE');
 
-    const fetchServerById = async () => {
-        if (!rmtToken) return;
-        const rep = await fetch(RMT_SERVER + `/designer/public/${city}`, {
-            headers: {
-                accept: 'application/json',
-                'Content-Type': 'application/json',
-                Authorization: `Bearer ${rmtToken}`,
-            },
-        });
-        if (rep.status !== 200) {
-            return;
-        }
-        const p: DesignerDetailsResponse = await rep.json();
-        console.log(p);
-        setMetadata({
-            id: p.id,
-            name: JSON.parse(p.name),
-            desc: JSON.parse(p.desc),
-            userId: p.userId,
-            userName: p.userName,
-            lastUpdateAt: p.lastUpdateAt,
-            type: p.type,
-            status: p.status,
-            svg: decompressFromBase64(p.svg),
-            data: p.data,
-        });
-        return;
-    };
-
     React.useEffect(() => {
-        if (type === 'real_world' || type === 'fantasy') {
-            fetch(`resources/metadata/${city}.json`)
-                .then(res => res.json())
-                .then(data => setMetadata({ ...data, justification: '' }));
-        } else {
-            fetchServerById();
-        }
-    }, [city]);
+        if (!isOpen) return;
+        let active = true;
+        setMetadata(emptyMetadata);
+
+        const loadDetails = async () => {
+            setIsLoadingDetails(true);
+            try {
+                if (type === 'real_world' || type === 'fantasy') {
+                    const res = await fetch(`resources/metadata/${city}.json`);
+                    const data = await res.json();
+                    if (active) setMetadata({ ...data, justification: '' });
+                } else {
+                    if (!rmtToken) return;
+                    const rep = await fetch(RMT_SERVER + `/designer/public/${city}`, {
+                        headers: {
+                            accept: 'application/json',
+                            'Content-Type': 'application/json',
+                            Authorization: `Bearer ${rmtToken}`,
+                        },
+                    });
+                    if (rep.status !== 200) return;
+                    const p: DesignerDetailsResponse = await rep.json();
+                    if (!active) return;
+                    setMetadata({
+                        id: p.id,
+                        name: JSON.parse(p.name),
+                        desc: JSON.parse(p.desc),
+                        userId: p.userId,
+                        userName: p.userName,
+                        lastUpdateAt: p.lastUpdateAt,
+                        type: p.type,
+                        status: p.status,
+                        svg: decompressFromBase64(p.svg),
+                        data: p.data,
+                    });
+                }
+            } finally {
+                if (active) setIsLoadingDetails(false);
+            }
+        };
+
+        void loadDetails();
+        return () => {
+            active = false;
+        };
+    }, [city, type, rmtToken, isOpen]);
 
     const handleEditRmp = () => {
         if (type === 'real_world' || type === 'fantasy') {
@@ -187,13 +219,34 @@ const DetailsModal = (props: {
     const rmpShareLink = `https://${window.location.host}/?app=rmp&searchParams=${city}`;
 
     const handleMasterImport = () => {
-        if (isMasterImport && (metadata as DesignerDetails).data !== undefined) {
-            CHN_MASTER.postMessage({
-                event: RMP_MASTER_CHANNEL_POST,
-                id: (metadata as DesignerDetails).id,
+        const detail = metadata as DesignerDetails;
+        if (effectiveMasterMode === 'replace') {
+            if (detail.id === undefined) return;
+            postMasterChannelMessage({
+                event: RMP_MASTER_CHANNEL_REPLACE_POST,
+                id: detail.id,
+                ...(effectiveRequestId ? { requestId: effectiveRequestId } : {}),
             });
+            onClose();
+            return;
+        }
+
+        if (effectiveMasterMode === 'import' && detail.data !== undefined) {
+            postMasterChannelMessage({
+                event: RMP_MASTER_CHANNEL_POST,
+                data: detail.data,
+                id: detail.id,
+                ...(effectiveRequestId ? { requestId: effectiveRequestId } : {}),
+            });
+            onClose();
         }
     };
+
+    const isMasterImportDisabled =
+        isLoadingDetails ||
+        (effectiveMasterMode === 'import'
+            ? (metadata as DesignerDetails).data === undefined
+            : (metadata as DesignerDetails).id === undefined);
 
     return (
         <Modal opened={isOpen} onClose={onClose} title={t('details.title')} size="100%">
@@ -287,9 +340,16 @@ const DetailsModal = (props: {
 
             <Group gap="xs" className={classes.footer}>
                 {isMasterImport ? (
-                    <ActionIcon aria-label={t('Import')} variant="default" onClick={handleMasterImport}>
-                        <BiImport />
-                    </ActionIcon>
+                    <Tooltip label={t('Import')}>
+                        <ActionIcon
+                            aria-label={t('Import')}
+                            variant="default"
+                            onClick={handleMasterImport}
+                            disabled={isMasterImportDisabled}
+                        >
+                            <BiImport />
+                        </ActionIcon>
+                    </Tooltip>
                 ) : (
                     <>
                         <ActionIcon aria-label={t('Like')} variant="default" disabled>

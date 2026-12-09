@@ -14,6 +14,7 @@ import {
     DesignerResponse,
     Events,
     Gallery,
+    MasterMode,
     MetadataDetail,
     RMT_SERVER,
     TAB_TYPES,
@@ -37,6 +38,39 @@ import {
 } from '@mantine/core';
 import { RMPage, RMSection, RMSectionHeader } from '@railmapgen/mantine-components';
 
+export const parseMasterGalleryParams = (
+    href: string
+): { tab?: TabType; masterMode: MasterMode; requestId: string | null } => {
+    try {
+        const url = new URL(href, 'http://localhost');
+        const searchParams = url.searchParams;
+        const rawMaster = searchParams.get('master');
+        let masterMode: MasterMode = 'none';
+        if (rawMaster === 'replace') {
+            masterMode = 'replace';
+        } else if (rawMaster && rawMaster !== 'false' && rawMaster !== '0') {
+            masterMode = 'import';
+        }
+
+        const rawTabId = searchParams.get('tabId');
+        const mappedTabId = rawTabId === '2' ? 'designer' : rawTabId;
+        let tab: TabType | undefined =
+            mappedTabId && TAB_TYPES.includes(mappedTabId as TabType) ? (mappedTabId as TabType) : undefined;
+
+        if (masterMode !== 'none' && (!tab || tab === 'real_world' || tab === 'fantasy')) {
+            tab = masterMode === 'replace' ? 'user' : 'designer';
+        }
+
+        return {
+            tab,
+            masterMode,
+            requestId: searchParams.get('requestId'),
+        };
+    } catch {
+        return { masterMode: 'none', requestId: null };
+    }
+};
+
 export default function GalleryView() {
     const navigate = useNavigate();
     const dispatch = useRootDispatch();
@@ -48,8 +82,14 @@ export default function GalleryView() {
     const [designerUser, setDesignerUser] = React.useState<Designer>({});
     const [userRole, setUserRole] = React.useState<'USER' | 'ADMIN'>('USER');
 
-    const [isMasterImport, setIsMasterImport] = React.useState(false);
-    const [type, setType] = React.useState<TabType>('real_world');
+    const initialParams = React.useMemo(
+        () => parseMasterGalleryParams(typeof window !== 'undefined' ? window.location.href : ''),
+        []
+    );
+    const [masterMode] = React.useState<MasterMode>(initialParams.masterMode);
+    const [requestId] = React.useState<string | null>(initialParams.requestId);
+    const isMasterImport = masterMode !== 'none';
+    const [type, setType] = React.useState<TabType>(initialParams.tab ?? 'real_world');
     const [city, setCity] = React.useState('shanghai');
     const [isDetailsModalOpen, setIsDetailsModalOpen] = React.useState(false);
     const handleDetails = (city: string) => {
@@ -184,9 +224,12 @@ export default function GalleryView() {
                     }>
             )
             .then(data => dispatch(setLogins(data)));
+    }, []);
+
+    React.useEffect(() => {
         fetchServerPublic();
         fetchServerUser();
-    }, [type]);
+    }, [type, rmtToken]);
 
     const [filterName, setFilterName] = React.useState('');
     const [filterID, setFilterID] = React.useState<string | null>(null);
@@ -199,20 +242,6 @@ export default function GalleryView() {
     ];
     const REAL_WORLD_AUTHOR_OPTIONS = Object.entries(logins.realWorld).map(([value, label]) => ({ value, label }));
     const FANTASY_AUTHOR_OPTIONS = Object.entries(logins.fantasy).map(([value, label]) => ({ value, label }));
-
-    React.useEffect(() => {
-        const url = new URL(window.location.href);
-        const searchParams = url.searchParams;
-        if (searchParams.size > 0) {
-            const id = searchParams.get('tabId');
-            if (id && TAB_TYPES.includes(id as TabType)) {
-                handleTabChange(id as TabType);
-            }
-
-            const master = searchParams.get('master');
-            setIsMasterImport(!!master);
-        }
-    }, []);
 
     const handleTabChange = (tab: TabType) => {
         setType(tab);
@@ -411,6 +440,8 @@ export default function GalleryView() {
                 userRole={userRole}
                 isOpen={isDetailsModalOpen}
                 onClose={() => setIsDetailsModalOpen(false)}
+                masterMode={masterMode}
+                requestId={requestId}
             />
         </RMPage>
     );

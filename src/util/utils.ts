@@ -1,4 +1,5 @@
 import pako from 'pako';
+import rmgRuntime from '@railmapgen/rmg-runtime';
 
 export const readFileAsText = (file: File) => {
     return new Promise((resolve: (text: string) => void) => {
@@ -28,21 +29,11 @@ export const makeGitHubIssueDetails = (
 };
 
 export const downloadAs = (filename: string, type: string, data: any) => {
-    const blob = new Blob([data], { type });
-    downloadBlobAs(filename, blob);
+    return rmgRuntime.downloadAs(filename, type, data);
 };
 
 export const downloadBlobAs = (filename: string, blob: Blob) => {
-    const url = window.URL.createObjectURL(blob);
-
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = filename;
-    document.body.appendChild(a);
-    a.click();
-
-    document.body.removeChild(a);
-    window.URL.revokeObjectURL(url);
+    return rmgRuntime.downloadBlobAs(filename, blob);
 };
 
 export const compressToBase64 = (input: string): string => {

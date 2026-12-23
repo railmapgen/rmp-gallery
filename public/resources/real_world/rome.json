@@ -1,0 +1,4537 @@
+{
+    "mapEnabled": false,
+    "mapStyle": {
+        "roads": {
+            "path": {
+                "enabled": true,
+                "casingColor": "#dedbd4",
+                "color": "#dedbd4",
+                "widthScale": 1
+            },
+            "local": {
+                "enabled": true,
+                "casingColor": "#cfd39c",
+                "color": "#fbf8d0",
+                "widthScale": 1
+            },
+            "collector": {
+                "enabled": true,
+                "casingColor": "#c8cf86",
+                "color": "#f7fabf",
+                "widthScale": 1
+            },
+            "arterial": {
+                "enabled": true,
+                "casingColor": "#d8ab62",
+                "color": "#f6d19b",
+                "widthScale": 1
+            }
+        },
+        "rails": {
+            "metro": {
+                "enabled": true,
+                "color": "#4d8fd1",
+                "widthScale": 1
+            },
+            "national": {
+                "enabled": true,
+                "color": "#8f8a83",
+                "widthScale": 1
+            }
+        },
+        "labels": {
+            "enabled": true,
+            "categories": {
+                "place-major": {
+                    "enabled": true,
+                    "color": "#3a342d",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "place-medium": {
+                    "enabled": true,
+                    "color": "#4a443d",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "place-minor": {
+                    "enabled": true,
+                    "color": "#625c54",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "road-arterial": {
+                    "enabled": true,
+                    "color": "#554f48",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "road-collector": {
+                    "enabled": true,
+                    "color": "#68625a",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "building": {
+                    "enabled": true,
+                    "color": "#726c64",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-water": {
+                    "enabled": true,
+                    "color": "#477285",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-park": {
+                    "enabled": true,
+                    "color": "#4f6f45",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-grass": {
+                    "enabled": true,
+                    "color": "#5f744e",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-forest": {
+                    "enabled": true,
+                    "color": "#4f6a43",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-farmland": {
+                    "enabled": true,
+                    "color": "#746d45",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-cemetery": {
+                    "enabled": true,
+                    "color": "#5e6f58",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-residential": {
+                    "enabled": true,
+                    "color": "#625c54",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-commercial": {
+                    "enabled": true,
+                    "color": "#795a5a",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-industrial": {
+                    "enabled": true,
+                    "color": "#675d75",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-education": {
+                    "enabled": true,
+                    "color": "#715f3b",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-healthcare": {
+                    "enabled": true,
+                    "color": "#7a5661",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-airport": {
+                    "enabled": true,
+                    "color": "#3d6482",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-rail": {
+                    "enabled": true,
+                    "color": "#3f3a34",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-metro": {
+                    "enabled": true,
+                    "color": "#4d6c88",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-platform": {
+                    "enabled": true,
+                    "color": "#655f58",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-entrance": {
+                    "enabled": true,
+                    "color": "#6f8496",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                }
+            }
+        }
+    },
+    "graph": {
+        "options": {
+            "type": "directed",
+            "multi": true,
+            "allowSelfLoops": true
+        },
+        "attributes": {},
+        "nodes": [
+            {
+                "key": "misc_node_AGI0Eg73E1",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 495,
+                    "y": 398,
+                    "type": "taipei-metro-line-badge",
+                    "taipei-metro-line-badge": {
+                        "code": "M",
+                        "size": 13.2,
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_yRIaHyjbPx",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 505,
+                    "y": 400,
+                    "type": "taipei-light-rail-line-badge",
+                    "taipei-light-rail-line-badge": {
+                        "code": "A",
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_mirhDrQII5",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 525,
+                    "y": 415,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Battistini"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -45.90686540731946,
+                            "y": 17.21196998020502,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_lXvyCXhZE-",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 560,
+                    "y": 415,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Cornelia"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -17.617447598979354,
+                            "y": -10.409653750964813,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_io56jDa0J5",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 625,
+                    "y": 415,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Baldo degli Ubaldi"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -39.2418761750386,
+                            "y": -10.957165271473196,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_6unlwuidCv",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 695,
+                    "y": 415,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Valle Aurelia"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -24.86039179735269,
+                            "y": -11.35438685644683,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_JWZqk3RJOh",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 745,
+                    "y": 415,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Cipro"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -11.612987352931793,
+                            "y": -10.549750996444608,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_8956CVhmBI",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 775,
+                    "y": 415,
+                    "type": "chongqingrt-int-2021",
+                    "chongqingrt-int-2021": {
+                        "names": [
+                            "",
+                            "Ottaviano"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "isRapid": false,
+                        "isWide": false,
+                        "wideDirection": "horizontal",
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ],
+                        "preciseNameOffsets": {
+                            "x": 12.135871072103644,
+                            "y": 3.962013032294429,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_aU4HX34sTI",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 775,
+                    "y": 350,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Mazzini"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 11.569570491771689,
+                            "y": 5.1946264371750175,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_h7JJtOEk0u",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 815,
+                    "y": 415,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Lepanto"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -17.608961749022214,
+                            "y": -10.43033663140374,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_9SRtBJ1rVF",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 865,
+                    "y": 415,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Flaminio"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -19.14536101798823,
+                            "y": -9.79016245480378,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_nQa8YQc3G0",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 905,
+                    "y": 415,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Spagna"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -12.56799771485217,
+                            "y": -11.827561921781125,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_pghFx5459P",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 920,
+                    "y": 435,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Barberini"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 10.04252064059371,
+                            "y": 3.7915492886087705,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_QQAIXiiX7n",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 935,
+                    "y": 450,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Repubblica"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 11.354386856446819,
+                            "y": 6.595556563194641,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_yfyPKb3gKA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 955,
+                    "y": 470,
+                    "type": "chongqingrt-int-2021",
+                    "chongqingrt-int-2021": {
+                        "names": [
+                            "",
+                            "Termini"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "isRapid": false,
+                        "isWide": false,
+                        "wideDirection": "horizontal",
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ],
+                        "preciseNameOffsets": {
+                            "x": 12.135871072103644,
+                            "y": -3.1238900624881705,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_ROo6nYazkr",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 975,
+                    "y": 490,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Vittorio Emanuele"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_6W4dXhF_5T",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 995,
+                    "y": 510,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Manzoni"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_iJYbZercYv",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1015,
+                    "y": 530,
+                    "type": "chongqingrt-int-2021",
+                    "chongqingrt-int-2021": {
+                        "names": [
+                            "",
+                            "San Giovanni"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "isRapid": false,
+                        "isWide": false,
+                        "wideDirection": "horizontal",
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ],
+                        "preciseNameOffsets": {
+                            "x": -25.577620227002505,
+                            "y": 12.011090863281169,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_86-ETuaDSe",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1045,
+                    "y": 560,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Re di Roma"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -61.1286617018034,
+                            "y": 7.7168758670830915,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_kjOUG_5KkE",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1070,
+                    "y": 585,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Ponte Lungo "
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -67.15254594004736,
+                            "y": 12.535983257678263,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_PqkQ8xCdpe",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1095,
+                    "y": 610,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Furio Camillo"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -70.96766036864467,
+                            "y": 10.72881798620507,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_ArcE7wPOb6",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1130,
+                    "y": 645,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Colli Albani"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -66.42864843856134,
+                            "y": 7.540275253193512,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_UQKOwrvCI5",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1155,
+                    "y": 670,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Arco di Travertino"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -92.56628357754137,
+                            "y": 4.706104767713816,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_O_3Ui4up57",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1180,
+                    "y": 695,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Porta Furba-Quadraro"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -115.23984927814342,
+                            "y": 13.208673886085615,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_tgjmbANe0E",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1200,
+                    "y": 715,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Numidio Quadrato"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -94.1187183891535,
+                            "y": 6.299647070142559,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_sr0bk3yzdO",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1220,
+                    "y": 735,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Lucio Sestio"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -67.01406613476635,
+                            "y": 6.570701781650525,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_Xpmgik2BCv",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1240,
+                    "y": 755,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Giulio Agricola"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -77.58487728802179,
+                            "y": 9.010094925051378,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_6E-9mrWQlJ",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1260,
+                    "y": 775,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Subaugusta"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -66.20092681528516,
+                            "y": 5.215453039153408,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_vxy9HZ70_S",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1280,
+                    "y": 795,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Cinecittà"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -60.237896867408885,
+                            "y": 6.84175649315849,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_wcEwzKk3Bb",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1305,
+                    "y": 820,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Anagnina"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 11.047308535427632,
+                            "y": 23.10454288278224,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "misc_node_cZnKfDE1lV",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1330,
+                    "y": 820,
+                    "type": "taipei-metro-line-badge",
+                    "taipei-metro-line-badge": {
+                        "code": "M",
+                        "size": 13.2,
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_T1B58l0n7M",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1340,
+                    "y": 823,
+                    "type": "taipei-light-rail-line-badge",
+                    "taipei-light-rail-line-badge": {
+                        "code": "A",
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_ZsLfM-ou-E",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 775,
+                    "y": 305,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Auditorium"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 11.700512606487056,
+                            "y": 4.452720928686347,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_uD_-p6NkPu",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 775,
+                    "y": 265,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Farnesina"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 10.425256303243529,
+                            "y": 1.9022083221992894,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "misc_node_IXiJLJJL71",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 835,
+                    "y": 260,
+                    "type": "taipei-metro-line-badge",
+                    "taipei-metro-line-badge": {
+                        "code": "M",
+                        "size": 13.2,
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_-RSZzR_mrZ",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 845,
+                    "y": 263,
+                    "type": "taipei-light-rail-line-badge",
+                    "taipei-light-rail-line-badge": {
+                        "code": "C",
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_jm-5R14IWp",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 775,
+                    "y": 495,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Piazza Pia/Castel Sant'Angelo"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -140.43275131164123,
+                            "y": 5.65080904222946,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_3kKw66SzB3",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 895,
+                    "y": 530,
+                    "type": "chongqingrt-int-2021",
+                    "chongqingrt-int-2021": {
+                        "names": [
+                            "",
+                            "Colosseo/Fori Imperiali"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "isRapid": false,
+                        "isWide": false,
+                        "wideDirection": "horizontal",
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ],
+                        "preciseNameOffsets": {
+                            "x": -54.390971134705865,
+                            "y": 2.9666385567497624,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_yRq791o8F3",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 930,
+                    "y": 495,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Cavour"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -37.77176345958433,
+                            "y": -0.9623226961446534,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_zj7Od2iOQY",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 855,
+                    "y": 495,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Venezia"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -8.485037189641847,
+                            "y": -9.779812459999226,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_7P7YiSlvwU",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 815,
+                    "y": 495,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Chiesa Nuova"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -30.528761599278276,
+                            "y": -10.724559980964418,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_XUD9aHrBrN",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 950,
+                    "y": 530,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Porta Metronia"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -31.120450621713232,
+                            "y": 16.15878175726169,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_NV7XskdTZI",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1045,
+                    "y": 530,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Lodi"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -7.654870997596936,
+                            "y": -9.15,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_FpSG6UqdYY",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1085,
+                    "y": 530,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Pigneto"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -16.59942832693269,
+                            "y": -9.963139319481186,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_mGGJY6u3ap",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1130,
+                    "y": 530,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Malatesta"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -22.562433459766247,
+                            "y": -8.878945288492035,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_o-N_lKoRu0",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1155,
+                    "y": 555,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Teano"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_KglpC-nSU2",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1185,
+                    "y": 585,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Gardenie"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_83st3j1idA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1215,
+                    "y": 615,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Mirt"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_vgZm4xmbVg",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1240,
+                    "y": 640,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Parco di Centocelle"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_Q63hTTaC4-",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1345,
+                    "y": 640,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Alessandrino"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_5RD67g8xEA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1420,
+                    "y": 640,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Torre Spaccata"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_DRgJqlEcnM",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1495,
+                    "y": 640,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Torre Maura"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_OYaZI1Uq8w",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1560,
+                    "y": 640,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Giardinetti"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_CqRDInzW9Z",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1585,
+                    "y": 665,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Torrenova"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_4Z1U-oHJFX",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1605,
+                    "y": 685,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Torre Angela"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_cGQRdhi_X1",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1630,
+                    "y": 710,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Torre Gaia"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_wZFI65Blfr",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1655,
+                    "y": 735,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Grotte Celoni"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_LwZeWcznLk",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1680,
+                    "y": 760,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Due Leoni/Fontana Candida"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_er6bYOhsMX",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1810,
+                    "y": 760,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Borghesiana"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_2mA14eJZAP",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1880,
+                    "y": 760,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Bolognetta"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_Bhqs2Cslyc",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1950,
+                    "y": 760,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Finocchio"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_b_36ZTZ738",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 2005,
+                    "y": 760,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Graniti"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_gXQyMrsDQ0",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 2055,
+                    "y": 760,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Monte Compatri/Pantano"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -37.635513172651876,
+                            "y": 22.174198038868546,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "misc_node_T0swrb099-",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 2080,
+                    "y": 760,
+                    "type": "taipei-metro-line-badge",
+                    "taipei-metro-line-badge": {
+                        "code": "M",
+                        "size": 13.2,
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_bF2N0masB8",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 2090,
+                    "y": 763,
+                    "type": "taipei-light-rail-line-badge",
+                    "taipei-light-rail-line-badge": {
+                        "code": "C",
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_K22pOjd87G",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 855,
+                    "y": 570,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Circo Massimo"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -71.33569297481709,
+                            "y": 2.981161063516403,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_EdYxQFO3OR",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 845,
+                    "y": 620,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Piramide"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 10.316452044202101,
+                            "y": 2.2812855652941035,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_89xfWUrTfz",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 845,
+                    "y": 650,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Garbatella"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 11.016327542424403,
+                            "y": 1.3481324733345001,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_a2bQqOJU_V",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 845,
+                    "y": 680,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Basilica San Paolo"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 13.115954037091303,
+                            "y": 2.981161063516403,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_WXBNahGBI8",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 845,
+                    "y": 710,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Marconi"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 13.815829535313602,
+                            "y": 3.6810579202438998,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_adJeGGnfgF",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 845,
+                    "y": 735,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "EUR Magliana"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 12.416078538869002,
+                            "y": 3.914335513981202,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_EjVPuODVfi",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 865,
+                    "y": 760,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "EUR Palasport"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -30.96488136608607,
+                            "y": 17.9546522543871,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_pb5z9_M6zr",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 910,
+                    "y": 760,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "EUR Fermi"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -1.6918658647633809,
+                            "y": 19.580906078306754,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_-zBHgl-CuE",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 965,
+                    "y": 760,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Laurentina"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 8.336860680518814,
+                            "y": 17.683597542879134,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "misc_node_M_OorV6Lri",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 985,
+                    "y": 755,
+                    "type": "taipei-metro-line-badge",
+                    "taipei-metro-line-badge": {
+                        "code": "M",
+                        "size": 13.2,
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_88efN5QFYl",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 995,
+                    "y": 757,
+                    "type": "taipei-light-rail-line-badge",
+                    "taipei-light-rail-line-badge": {
+                        "code": "B",
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_oCgKeFDEzA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 995,
+                    "y": 430,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Castro Pretorio"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 7.543618614177756,
+                            "y": 7.516073597996334,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_IwZPx9adJ9",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1025,
+                    "y": 400,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Policlinico"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 9.953190692911122,
+                            "y": 4.704952131396871,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_uKRxzSQrrv",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1055,
+                    "y": 370,
+                    "type": "chongqingrt-int-2021",
+                    "chongqingrt-int-2021": {
+                        "names": [
+                            "",
+                            "Bologna"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "isRapid": false,
+                        "isWide": false,
+                        "wideDirection": "horizontal",
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ],
+                        "preciseNameOffsets": {
+                            "x": 12.397611576175604,
+                            "y": -6.9920324594400896,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_QMfs2eJnfe",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1100,
+                    "y": 370,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Tiburtina"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_LfHU20Zu6r",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1155,
+                    "y": 370,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Quintiliani"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_HeXO0dGbnb",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1215,
+                    "y": 370,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Monti Tiburtini"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none"
+                    }
+                }
+            },
+            {
+                "key": "stn_7vDx6y248d",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1295,
+                    "y": 370,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Pietralata"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 7.744439266700269,
+                            "y": 18.158281341184505,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_7UDwzvxoSS",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1325,
+                    "y": 340,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Santa Maria del Soccorso"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 10.776278638962372,
+                            "y": 6.0285923586345636,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_2u21EeKR85",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1355,
+                    "y": 310,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Ponte Mammolo"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 12.673611989432708,
+                            "y": 6.84173167811575,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_dZVyO4J7FG",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1390,
+                    "y": 275,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Rebibbia"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": 14.29989062839508,
+                            "y": 9.010119740094053,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "misc_node_AoQ2dR8eYj",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1410,
+                    "y": 265,
+                    "type": "taipei-metro-line-badge",
+                    "taipei-metro-line-badge": {
+                        "code": "M",
+                        "size": 13.2,
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_Hppniw8t_V",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1420,
+                    "y": 267,
+                    "type": "taipei-light-rail-line-badge",
+                    "taipei-light-rail-line-badge": {
+                        "code": "B",
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_B868SYkfNn",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1055,
+                    "y": 320,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Sant'Agnese/Annibaliano "
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -118.69572717449257,
+                            "y": 2.3019649715646366,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_O-Vc6x6qke",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1055,
+                    "y": 290,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Libia"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -35.6168154863589,
+                            "y": 2.926618299573862,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_rnMV7_qYwn",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1055,
+                    "y": 260,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Conca d'Oro"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -65.39197016340313,
+                            "y": 3.967719888193731,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "stn_g60LOlbxfA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1105,
+                    "y": 210,
+                    "type": "london-tube-int",
+                    "london-tube-int": {
+                        "names": [
+                            "Jonio"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "stepFreeAccess": "none",
+                        "preciseNameOffsets": {
+                            "x": -10.576510891043835,
+                            "y": -14.199290847803079,
+                            "anchor": "start"
+                        }
+                    }
+                }
+            },
+            {
+                "key": "misc_node_HpUL0U9JYN",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1095,
+                    "y": 175,
+                    "type": "taipei-metro-line-badge",
+                    "taipei-metro-line-badge": {
+                        "code": "M",
+                        "size": 13.2,
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_64tOjDNIPt",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1105,
+                    "y": 177,
+                    "type": "taipei-light-rail-line-badge",
+                    "taipei-light-rail-line-badge": {
+                        "code": "B1",
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_Gjo8deXR8_",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 635,
+                    "y": 240,
+                    "type": "text",
+                    "text": {
+                        "content": "In costruzione",
+                        "fontSize": 7,
+                        "lineHeight": 16,
+                        "textAnchor": "middle",
+                        "dominantBaseline": "middle",
+                        "language": "en",
+                        "color": [
+                            "other",
+                            "other",
+                            "#000000",
+                            "#fff"
+                        ],
+                        "rotate": 0,
+                        "italic": "normal",
+                        "bold": "normal",
+                        "outline": 0
+                    }
+                }
+            },
+            {
+                "key": "misc_node_LQ_d9aX7Yc",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 480,
+                    "y": 240,
+                    "type": "virtual",
+                    "virtual": {}
+                }
+            },
+            {
+                "key": "misc_node_gC5so-_4yV",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 595,
+                    "y": 240,
+                    "type": "virtual",
+                    "virtual": {}
+                }
+            },
+            {
+                "key": "misc_node_BZjS_HE3nO",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 480,
+                    "y": 220,
+                    "type": "virtual",
+                    "virtual": {}
+                }
+            },
+            {
+                "key": "misc_node_Fo1mJEXME8",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 595,
+                    "y": 220,
+                    "type": "virtual",
+                    "virtual": {}
+                }
+            },
+            {
+                "key": "misc_node_nVfO7CBxcv",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 640,
+                    "y": 220,
+                    "type": "text",
+                    "text": {
+                        "content": "Linea in esercizio",
+                        "fontSize": 7,
+                        "lineHeight": 16,
+                        "textAnchor": "middle",
+                        "dominantBaseline": "middle",
+                        "language": "en",
+                        "color": [
+                            "other",
+                            "other",
+                            "#000000",
+                            "#fff"
+                        ],
+                        "rotate": 0,
+                        "italic": "normal",
+                        "bold": "normal",
+                        "outline": 0
+                    }
+                }
+            },
+            {
+                "key": "misc_node_HPml9Lyyfb",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 480,
+                    "y": 200,
+                    "type": "virtual",
+                    "virtual": {}
+                }
+            },
+            {
+                "key": "misc_node_XhPq4tjLQw",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 520,
+                    "y": 200,
+                    "type": "virtual",
+                    "virtual": {}
+                }
+            },
+            {
+                "key": "misc_node_feRocswxz9",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 520,
+                    "y": 160,
+                    "type": "virtual",
+                    "virtual": {}
+                }
+            },
+            {
+                "key": "misc_node_gxtGEOdauz",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 480,
+                    "y": 160,
+                    "type": "virtual",
+                    "virtual": {}
+                }
+            },
+            {
+                "key": "misc_node_zpMGjN0CTd",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 480,
+                    "y": 160,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_Xzm08aUw3-",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 480,
+                    "y": 180,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_cUCCXnNZlI",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 485,
+                    "y": 160,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_2nrmSWZu6q",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 485,
+                    "y": 180,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_HGaDZS3dT7",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 490,
+                    "y": 160,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_pXOAHFdYCv",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 490,
+                    "y": 180,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_GfsVEIC_EK",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 495,
+                    "y": 160,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_e6dPBCwm5m",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 495,
+                    "y": 180,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_dltUrvH5hK",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 500,
+                    "y": 160,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_x2Gn-KYeCs",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 500,
+                    "y": 180,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_IgYFHJip5_",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 505,
+                    "y": 160,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_EpntTVVrHP",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 505,
+                    "y": 180,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_XaaA8rI60Q",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 511,
+                    "y": 160,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_4AaxgYT2dU",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 511,
+                    "y": 180,
+                    "type": "shmetro-text-line-badge",
+                    "shmetro-text-line-badge": {
+                        "names": [
+                            "",
+                            ""
+                        ],
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_nmiGDajeqv",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 500,
+                    "y": 180,
+                    "type": "text",
+                    "text": {
+                        "content": "M",
+                        "fontSize": 30,
+                        "lineHeight": 16,
+                        "textAnchor": "middle",
+                        "dominantBaseline": "middle",
+                        "language": "berlin",
+                        "color": [
+                            "other",
+                            "other",
+                            "#ffffff",
+                            "#fff"
+                        ],
+                        "rotate": 0,
+                        "italic": "normal",
+                        "bold": "bold",
+                        "outline": 0
+                    }
+                }
+            },
+            {
+                "key": "misc_node_6myT1bM5t4",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 650,
+                    "y": 180,
+                    "type": "text",
+                    "text": {
+                        "content": "etropolitana di Roma",
+                        "fontSize": 25,
+                        "lineHeight": 16,
+                        "textAnchor": "middle",
+                        "dominantBaseline": "middle",
+                        "language": "en",
+                        "color": [
+                            "other",
+                            "other",
+                            "#000000",
+                            "#fff"
+                        ],
+                        "rotate": 0,
+                        "italic": "normal",
+                        "bold": "normal",
+                        "outline": 0
+                    }
+                }
+            }
+        ],
+        "edges": [
+            {
+                "key": "line_F-8aDJc8JY",
+                "source": "stn_mirhDrQII5",
+                "target": "stn_lXvyCXhZE-",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_Qw1taVg_36",
+                "source": "stn_lXvyCXhZE-",
+                "target": "stn_io56jDa0J5",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_RotyE7CfvO",
+                "source": "stn_io56jDa0J5",
+                "target": "stn_6unlwuidCv",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_16XQm7YEwm",
+                "source": "stn_6unlwuidCv",
+                "target": "stn_JWZqk3RJOh",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_1dDysxdtPW",
+                "source": "stn_JWZqk3RJOh",
+                "target": "stn_8956CVhmBI",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_mduTtaFvQh",
+                "source": "stn_aU4HX34sTI",
+                "target": "stn_8956CVhmBI",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "china-railway",
+                    "china-railway": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_oG2zUQH5ta",
+                "source": "stn_8956CVhmBI",
+                "target": "stn_9SRtBJ1rVF",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_PuiAcD_IzM",
+                "source": "stn_9SRtBJ1rVF",
+                "target": "stn_nQa8YQc3G0",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_W7AQ4YJgLq",
+                "source": "stn_nQa8YQc3G0",
+                "target": "stn_pghFx5459P",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_PFZAdtgPQK",
+                "source": "stn_pghFx5459P",
+                "target": "stn_QQAIXiiX7n",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_tELboboeAf",
+                "source": "stn_QQAIXiiX7n",
+                "target": "stn_yfyPKb3gKA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_vvlu9JyA-Q",
+                "source": "stn_yfyPKb3gKA",
+                "target": "stn_ROo6nYazkr",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_mr07bsJ5bO",
+                "source": "stn_ROo6nYazkr",
+                "target": "stn_6W4dXhF_5T",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_Pqs5oik19-",
+                "source": "stn_6W4dXhF_5T",
+                "target": "stn_iJYbZercYv",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_sNX4g47BbJ",
+                "source": "stn_iJYbZercYv",
+                "target": "stn_86-ETuaDSe",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_Nf3jQzUD7f",
+                "source": "stn_86-ETuaDSe",
+                "target": "stn_kjOUG_5KkE",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_VDbQO3nP1N",
+                "source": "stn_kjOUG_5KkE",
+                "target": "stn_PqkQ8xCdpe",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_E5h1_oAnbP",
+                "source": "stn_PqkQ8xCdpe",
+                "target": "stn_ArcE7wPOb6",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_uEFxV77_gK",
+                "source": "stn_ArcE7wPOb6",
+                "target": "stn_UQKOwrvCI5",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line__ozSx3JeC3",
+                "source": "stn_UQKOwrvCI5",
+                "target": "stn_O_3Ui4up57",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_gii-Z_TF6-",
+                "source": "stn_O_3Ui4up57",
+                "target": "stn_tgjmbANe0E",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_yQBxBXGmQZ",
+                "source": "stn_tgjmbANe0E",
+                "target": "stn_vxy9HZ70_S",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_dbnxfEk6fL",
+                "source": "stn_vxy9HZ70_S",
+                "target": "stn_wcEwzKk3Bb",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff7b00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_CW0UpWx4-p",
+                "source": "stn_uD_-p6NkPu",
+                "target": "stn_aU4HX34sTI",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "china-railway",
+                    "china-railway": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_xOUXQlmOxs",
+                "source": "stn_8956CVhmBI",
+                "target": "stn_jm-5R14IWp",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "china-railway",
+                    "china-railway": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_i5FEWJv6if",
+                "source": "stn_3kKw66SzB3",
+                "target": "stn_yRq791o8F3",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_9vdHESvNyL",
+                "source": "stn_yRq791o8F3",
+                "target": "stn_yfyPKb3gKA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_By4ZMlKU5r",
+                "source": "stn_zj7Od2iOQY",
+                "target": "stn_3kKw66SzB3",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "china-railway",
+                    "china-railway": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_G-RSx685ew",
+                "source": "stn_jm-5R14IWp",
+                "target": "stn_7P7YiSlvwU",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "china-railway",
+                    "china-railway": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_EKCd0j6Vre",
+                "source": "stn_7P7YiSlvwU",
+                "target": "stn_zj7Od2iOQY",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "china-railway",
+                    "china-railway": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_De7lA7aMbf",
+                "source": "stn_3kKw66SzB3",
+                "target": "stn_iJYbZercYv",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_jN66Esazxq",
+                "source": "stn_iJYbZercYv",
+                "target": "stn_FpSG6UqdYY",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_MEWQTMlcEk",
+                "source": "stn_FpSG6UqdYY",
+                "target": "stn_mGGJY6u3ap",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_7aPZ9pfvWk",
+                "source": "stn_mGGJY6u3ap",
+                "target": "stn_o-N_lKoRu0",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "ro-perp",
+                    "ro-perp": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 18.33
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_ouTbBtTj5V",
+                "source": "stn_o-N_lKoRu0",
+                "target": "stn_KglpC-nSU2",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "ro-perp",
+                    "ro-perp": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 18.33
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_-OY5zyKz6E",
+                "source": "stn_KglpC-nSU2",
+                "target": "stn_83st3j1idA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_xBihQ9RoKg",
+                "source": "stn_83st3j1idA",
+                "target": "stn_vgZm4xmbVg",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "ro-perp",
+                    "ro-perp": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 18.33
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_3nivMuqOpR",
+                "source": "stn_vgZm4xmbVg",
+                "target": "stn_Q63hTTaC4-",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_Ee1-Ze5vw6",
+                "source": "stn_Q63hTTaC4-",
+                "target": "stn_5RD67g8xEA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_9zapfakGdO",
+                "source": "stn_5RD67g8xEA",
+                "target": "stn_OYaZI1Uq8w",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_0sUpsme427",
+                "source": "stn_OYaZI1Uq8w",
+                "target": "stn_CqRDInzW9Z",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_RBQUp61_6N",
+                "source": "stn_CqRDInzW9Z",
+                "target": "stn_4Z1U-oHJFX",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_E1D8ymcjQT",
+                "source": "stn_4Z1U-oHJFX",
+                "target": "stn_cGQRdhi_X1",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_K2B7F1Msn3",
+                "source": "stn_cGQRdhi_X1",
+                "target": "stn_wZFI65Blfr",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_NphsiQsQ-T",
+                "source": "stn_wZFI65Blfr",
+                "target": "stn_LwZeWcznLk",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_r9Z9kLrnC4",
+                "source": "stn_LwZeWcznLk",
+                "target": "stn_gXQyMrsDQ0",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#0eeb54",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_RPwF_mwOv9",
+                "source": "stn_K22pOjd87G",
+                "target": "stn_3kKw66SzB3",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_93DbCUjwzw",
+                "source": "stn_K22pOjd87G",
+                "target": "stn_EdYxQFO3OR",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "to",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_LuAGBuYsdw",
+                "source": "stn_EdYxQFO3OR",
+                "target": "stn_89xfWUrTfz",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_mQuQ1Mkzji",
+                "source": "stn_89xfWUrTfz",
+                "target": "stn_EjVPuODVfi",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "perpendicular",
+                    "perpendicular": {
+                        "startFrom": "to",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 18.33
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_W446YTa-PF",
+                "source": "stn_EjVPuODVfi",
+                "target": "stn_pb5z9_M6zr",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_Zm1aFM1TEH",
+                "source": "stn_pb5z9_M6zr",
+                "target": "stn_-zBHgl-CuE",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_kXBTgvyue5",
+                "source": "stn_yfyPKb3gKA",
+                "target": "stn_oCgKeFDEzA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_hxRk-5hiaa",
+                "source": "stn_oCgKeFDEzA",
+                "target": "stn_IwZPx9adJ9",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_kmeJ0lAuhr",
+                "source": "stn_IwZPx9adJ9",
+                "target": "stn_uKRxzSQrrv",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_FIQWZMD-nC",
+                "source": "stn_uKRxzSQrrv",
+                "target": "stn_QMfs2eJnfe",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_9RgMSIgWqh",
+                "source": "stn_QMfs2eJnfe",
+                "target": "stn_7vDx6y248d",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_2W7y9TfGjj",
+                "source": "stn_7vDx6y248d",
+                "target": "stn_dZVyO4J7FG",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_2x1KUUZYPx",
+                "source": "stn_uKRxzSQrrv",
+                "target": "stn_rnMV7_qYwn",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_7HU-RnQONf",
+                "source": "stn_rnMV7_qYwn",
+                "target": "stn_g60LOlbxfA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#240eeb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_Nd8rmwfqwJ",
+                "source": "misc_node_LQ_d9aX7Yc",
+                "target": "misc_node_gC5so-_4yV",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "china-railway",
+                    "china-railway": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#dbdbdb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_yTJJVjXgMo",
+                "source": "misc_node_BZjS_HE3nO",
+                "target": "misc_node_Fo1mJEXME8",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#dbdbdb",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_F59hH3mK1f",
+                "source": "misc_node_HPml9Lyyfb",
+                "target": "misc_node_XhPq4tjLQw",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_9Q8-T-h2j7",
+                "source": "misc_node_XhPq4tjLQw",
+                "target": "misc_node_feRocswxz9",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_ataS4w15wa",
+                "source": "misc_node_HPml9Lyyfb",
+                "target": "misc_node_gxtGEOdauz",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_aSFnIqz8h8",
+                "source": "misc_node_gxtGEOdauz",
+                "target": "misc_node_feRocswxz9",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "other",
+                            "other",
+                            "#ff0f4b",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            }
+        ]
+    },
+    "svgViewBoxZoom": 219.52465443760988,
+    "svgViewBoxMin": {
+        "x": -791.5873163870488,
+        "y": -358.37812918870816
+    },
+    "version": 82,
+    "images": []
+}

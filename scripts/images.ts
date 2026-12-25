@@ -80,17 +80,25 @@ export const makeImage = async (filePath: string, svg = false) => {
         "//button[contains(@class, 'chakra-menu__menuitem')][starts-with(@id, 'menu-list-download-menuitem-')][3]";
     await driver.findElement(By.xpath(exportImageButtonXPath)).click();
 
+    const downloadButtonXPath = '//*[@id="download_button"]';
+    await driver.wait(until.elementLocated(By.xpath(downloadButtonXPath)), 10000);
+
     if (svg) {
-        const dropdownXpath = '/html/body/div[7]/div[3]/div/section/div/div[1]/div/div/select';
+        const dropdownXpath = '//section[.//*[@id="download_button"]]//select[option[@value="svg"]]';
         await driver.findElement(By.xpath(dropdownXpath)).click();
-        const option2Xpath = '/html/body/div[7]/div[3]/div/section/div/div[1]/div/div/select/option[2]';
+        const option2Xpath = '//section[.//*[@id="download_button"]]//select/option[@value="svg"]';
         await driver.findElement(By.xpath(option2Xpath)).click();
     }
 
-    driver.findElement(By.xpath('/html/body/div[7]/div[3]/div/section/div/div[3]/label/span[2]')).click();
-    driver.findElement(By.xpath('/html/body/div[7]/div[3]/div/section/div/label[2]/span[1]')).click();
+    const shareInfoInput = await driver.findElement(By.id('share_info'));
+    if ((await shareInfoInput.isEnabled()) && !(await shareInfoInput.isSelected())) {
+        await driver.findElement(By.xpath('//input[@id="share_info"]/following-sibling::span[1]')).click();
+    }
+    const agreeTermsInput = await driver.findElement(By.id('agree_terms'));
+    if (!(await agreeTermsInput.isSelected())) {
+        await driver.findElement(By.xpath('//input[@id="agree_terms"]/following-sibling::span[1]')).click();
+    }
 
-    const downloadButtonXPath = '//*[@id="download_button"]';
     await driver.findElement(By.xpath(downloadButtonXPath)).click();
 
     let retry = 0;

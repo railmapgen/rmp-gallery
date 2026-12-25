@@ -88,7 +88,7 @@ export const makeImage = async (filePath: string, svg = false) => {
     }
 
     driver.findElement(By.xpath('/html/body/div[7]/div[3]/div/section/div/div[3]/label/span[2]')).click();
-    driver.findElement(By.xpath('/html/body/div[7]/div[3]/div/section/div/label[2]/span[1]')).click();
+    driver.findElement(By.xpath('/html/body/div[7]/div[3]/div/section/div/label[1]/span[1]')).click();
 
     const downloadButtonXPath = '//*[@id="download_button"]';
     await driver.findElement(By.xpath(downloadButtonXPath)).click();

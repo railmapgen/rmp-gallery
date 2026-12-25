@@ -138,7 +138,7 @@ jobs:
 
           # 05: RMP/RMT custom metro fonts + Bold/Italic Noto weights (resolved via explicit font-family/weight queries)
           cp -r ../rmp/public/fonts/* fonts/05-rmp-and-styles/
-          cp ../rmt/public/fonts/*.ttf fonts/05-rmp-and-styles/
+          cp ../rmt/tauri/fonts/*.ttf fonts/05-rmp-and-styles/
           find /usr/share/fonts -type f \( \
             -name "NotoSansCJK-Bold.ttc" \
             -o -name "NotoSerifCJK-Bold.ttc" \

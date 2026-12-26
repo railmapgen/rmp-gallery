@@ -158,4 +158,31 @@ describe('DetailsModal master import/replace protocol', () => {
 
         fetchMock.mockRestore();
     });
+
+    it('renders a download link with download attribute for real_world works', async () => {
+        const fetchMock = vi.spyOn(globalThis, 'fetch').mockResolvedValue({
+            status: 200,
+            json: async () => ({
+                name: { en: 'Shanghai' },
+                desc: { en: 'Shanghai Metro' },
+                reference: '',
+                remainingUpdateCount: 0,
+                updateHistory: [],
+            }),
+        } as Response);
+
+        const store = createStore();
+        render(
+            <MemoryRouter>
+                <DetailsModal city="shanghai" type="real_world" userRole="USER" isOpen={true} onClose={vi.fn()} />
+            </MemoryRouter>,
+            { store }
+        );
+
+        const downloadLink = await screen.findByRole('link', { name: 'Download' });
+        expect(downloadLink).toHaveAttribute('href', 'resources/real_world/shanghai.json');
+        expect(downloadLink).toHaveAttribute('download', 'shanghai.json');
+
+        fetchMock.mockRestore();
+    });
 });

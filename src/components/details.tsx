@@ -426,8 +426,7 @@ const DetailsModal = (props: {
                                     variant="default"
                                     aria-label={t('details.download')}
                                     href={`resources/${type}/${city}.json`}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
+                                    download={`${city}.json`}
                                 >
                                     <MdOutlineDownload />
                                 </ActionIcon>

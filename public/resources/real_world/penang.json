@@ -1,0 +1,1535 @@
+{
+    "mapEnabled": false,
+    "mapStyle": {
+        "roads": {
+            "path": {
+                "enabled": true,
+                "casingColor": "#dedbd4",
+                "color": "#dedbd4",
+                "widthScale": 1
+            },
+            "local": {
+                "enabled": true,
+                "casingColor": "#cfd39c",
+                "color": "#fbf8d0",
+                "widthScale": 1
+            },
+            "collector": {
+                "enabled": true,
+                "casingColor": "#c8cf86",
+                "color": "#f7fabf",
+                "widthScale": 1
+            },
+            "arterial": {
+                "enabled": true,
+                "casingColor": "#d8ab62",
+                "color": "#f6d19b",
+                "widthScale": 1
+            }
+        },
+        "rails": {
+            "metro": {
+                "enabled": true,
+                "color": "#4d8fd1",
+                "widthScale": 1
+            },
+            "national": {
+                "enabled": true,
+                "color": "#8f8a83",
+                "widthScale": 1
+            }
+        },
+        "labels": {
+            "enabled": true,
+            "categories": {
+                "place-major": {
+                    "enabled": true,
+                    "color": "#3a342d",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "place-medium": {
+                    "enabled": true,
+                    "color": "#4a443d",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "place-minor": {
+                    "enabled": true,
+                    "color": "#625c54",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "road-arterial": {
+                    "enabled": true,
+                    "color": "#554f48",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "road-collector": {
+                    "enabled": true,
+                    "color": "#68625a",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "building": {
+                    "enabled": true,
+                    "color": "#726c64",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-water": {
+                    "enabled": true,
+                    "color": "#477285",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-park": {
+                    "enabled": true,
+                    "color": "#4f6f45",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-grass": {
+                    "enabled": true,
+                    "color": "#5f744e",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-forest": {
+                    "enabled": true,
+                    "color": "#4f6a43",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-farmland": {
+                    "enabled": true,
+                    "color": "#746d45",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-cemetery": {
+                    "enabled": true,
+                    "color": "#5e6f58",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-residential": {
+                    "enabled": true,
+                    "color": "#625c54",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-commercial": {
+                    "enabled": true,
+                    "color": "#795a5a",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-industrial": {
+                    "enabled": true,
+                    "color": "#675d75",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-education": {
+                    "enabled": true,
+                    "color": "#715f3b",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-healthcare": {
+                    "enabled": true,
+                    "color": "#7a5661",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-airport": {
+                    "enabled": true,
+                    "color": "#3d6482",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-rail": {
+                    "enabled": true,
+                    "color": "#3f3a34",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-metro": {
+                    "enabled": true,
+                    "color": "#4d6c88",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-platform": {
+                    "enabled": true,
+                    "color": "#655f58",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-entrance": {
+                    "enabled": true,
+                    "color": "#6f8496",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                }
+            }
+        }
+    },
+    "graph": {
+        "options": {
+            "type": "directed",
+            "multi": true,
+            "allowSelfLoops": true
+        },
+        "attributes": {},
+        "nodes": [
+            {
+                "key": "stn_VNrlB3xqT4",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -385,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Macallum"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "19",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_b4ePM63QuS",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": 61.08,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Penang International Airport\t"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "03",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_TgDrlKoRjE",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": 33.2,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Sungai Tiram"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "04",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_mot7Au7Y0T",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": 166.25,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "PSR-A"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "A",
+                        "stationCode": "01",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_BbpALKx2Pw",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1020.21,
+                    "y": -386.1,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Penang Sentral"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "31",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_O1c8-MB8B7",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": 88.96,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "\tPermatang Damar Laut "
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "02",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_caQQSHie0Z",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": 5.32,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "FIZ South"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "05",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_jhMyy2UAzj",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -50.44,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "\tJalan Tengah "
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "07",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_ozyk-Mtz2Y",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -106.2,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "\tBukit Jambul"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "09",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_8gEDaX0OJh",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -78.32,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "SPICE"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "08",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_3EzNIopdba",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -357.12,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Bandar Sri Pinang"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "18",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_IE652ejXoi",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -22.56,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "FIZ North"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "06",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_VEV5Ip4MxY",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -134.08,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Sungai Nibong"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "10",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_UvxWAGYErA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 952.97,
+                    "y": -386.1,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Jalan Bagan Luar"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "30",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_16x7J-MneH",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -217.72,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Jalan Universiti"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "13",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_gfDi0-9hoA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 471.71,
+                    "y": -423.29,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Komtar"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "20",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_3y4Z_wdwAX",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -273.48,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Penang Waterfront"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "15",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_N-nbPJmrQ9",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -161.96,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Sungai Dua"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "11",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_OeNeWQ66DO",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -245.6,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Gelugor"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "14",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_lJgGVM0zBI",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -189.84,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Batu Uban"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "12",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_peTI4-S5cX",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -301.36,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "East Jelutong"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "16",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_PVn8Wnt06g",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 510,
+                    "y": -329.24,
+                    "type": "mrt-basic",
+                    "mrt-basic": {
+                        "names": [
+                            "Sungai Pinang"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "top",
+                        "lineCode": "S",
+                        "stationCode": "17",
+                        "isTram": false,
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_jmYXnP0C9k",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 362.15,
+                    "y": 125.29,
+                    "type": "virtual",
+                    "virtual": {}
+                }
+            },
+            {
+                "key": "misc_node_yhpw_ECp-T",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 784.44,
+                    "y": 128.06,
+                    "type": "virtual",
+                    "virtual": {}
+                }
+            },
+            {
+                "key": "misc_node_fooD0gO0mP",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 438.73,
+                    "y": 122.7,
+                    "type": "text",
+                    "text": {
+                        "content": "Strait Of Malacca",
+                        "fontSize": 16,
+                        "lineHeight": 16,
+                        "textAnchor": "middle",
+                        "dominantBaseline": "middle",
+                        "language": "en",
+                        "color": [
+                            "other",
+                            "other",
+                            "#000000",
+                            "#fff"
+                        ],
+                        "rotate": 0,
+                        "italic": "normal",
+                        "bold": "normal",
+                        "outline": 0
+                    }
+                }
+            },
+            {
+                "key": "misc_node_dFJqIHqprc",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 784.44,
+                    "y": -453.91,
+                    "type": "virtual",
+                    "virtual": {}
+                }
+            },
+            {
+                "key": "misc_node_9xiM00vugd",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1045,
+                    "y": -385,
+                    "type": "facilities",
+                    "facilities": {
+                        "type": "bus_interchange"
+                    }
+                }
+            },
+            {
+                "key": "misc_node_6kUCE3Npyo",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1078.97,
+                    "y": -381.32,
+                    "type": "facilities",
+                    "facilities": {
+                        "type": "hsr"
+                    }
+                }
+            },
+            {
+                "key": "misc_node_TtBHRTSb6p",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 1061.34,
+                    "y": -383.66,
+                    "type": "facilities",
+                    "facilities": {
+                        "type": "cruise_centre"
+                    }
+                }
+            },
+            {
+                "key": "misc_node_0q_eFFMoxL",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 783.37,
+                    "y": -169.09,
+                    "type": "text",
+                    "text": {
+                        "content": "Strait Of Penang",
+                        "fontSize": 50,
+                        "lineHeight": 16,
+                        "textAnchor": "middle",
+                        "dominantBaseline": "middle",
+                        "language": "en",
+                        "color": [
+                            "other",
+                            "other",
+                            "#000000",
+                            "#fff"
+                        ],
+                        "rotate": 90,
+                        "italic": "normal",
+                        "bold": "normal",
+                        "outline": 0
+                    }
+                }
+            },
+            {
+                "key": "misc_node_1N2r1cHkg1",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": 535.48,
+                    "y": 64.32,
+                    "type": "facilities",
+                    "facilities": {
+                        "type": "airport_sg"
+                    }
+                }
+            }
+        ],
+        "edges": [
+            {
+                "key": "line_ta6ik8XEbA",
+                "source": "stn_VNrlB3xqT4",
+                "target": "stn_3EzNIopdba",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_L1Jq-FVHiI",
+                "source": "stn_3EzNIopdba",
+                "target": "stn_PVn8Wnt06g",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_vjAaFeCuE_",
+                "source": "stn_PVn8Wnt06g",
+                "target": "stn_peTI4-S5cX",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_sP-CmCW-AX",
+                "source": "stn_peTI4-S5cX",
+                "target": "stn_3y4Z_wdwAX",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_YP8jHJWs2A",
+                "source": "stn_gfDi0-9hoA",
+                "target": "stn_VNrlB3xqT4",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_fFYpshwAwF",
+                "source": "stn_VNrlB3xqT4",
+                "target": "stn_UvxWAGYErA",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_d-ivnpom_Y",
+                "source": "stn_UvxWAGYErA",
+                "target": "stn_BbpALKx2Pw",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_I3sGgU1n_5",
+                "source": "stn_3y4Z_wdwAX",
+                "target": "stn_OeNeWQ66DO",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_tV6AFTI82U",
+                "source": "stn_OeNeWQ66DO",
+                "target": "stn_16x7J-MneH",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_5LzDiwUQVz",
+                "source": "stn_16x7J-MneH",
+                "target": "stn_lJgGVM0zBI",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_2H7XaSh4nk",
+                "source": "stn_lJgGVM0zBI",
+                "target": "stn_N-nbPJmrQ9",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_FJmDiDpiKz",
+                "source": "stn_N-nbPJmrQ9",
+                "target": "stn_VEV5Ip4MxY",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_v0Hyuki9lb",
+                "source": "stn_VEV5Ip4MxY",
+                "target": "stn_ozyk-Mtz2Y",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_CJYlQbE8bm",
+                "source": "stn_ozyk-Mtz2Y",
+                "target": "stn_8gEDaX0OJh",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_bFlxvFFhRz",
+                "source": "stn_8gEDaX0OJh",
+                "target": "stn_jhMyy2UAzj",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_TzOKi3zXhe",
+                "source": "stn_jhMyy2UAzj",
+                "target": "stn_IE652ejXoi",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_cf17Auuy7H",
+                "source": "stn_IE652ejXoi",
+                "target": "stn_caQQSHie0Z",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_TI3jTRy5ej",
+                "source": "stn_caQQSHie0Z",
+                "target": "stn_TgDrlKoRjE",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_TMN8-pcMLz",
+                "source": "stn_TgDrlKoRjE",
+                "target": "stn_b4ePM63QuS",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_FBD6YiiRyK",
+                "source": "stn_b4ePM63QuS",
+                "target": "stn_O1c8-MB8B7",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_mqZUCcTIbL",
+                "source": "stn_O1c8-MB8B7",
+                "target": "stn_mot7Au7Y0T",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "singapore",
+                            "dtl",
+                            "#0057b7",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_NB-8IXyVcV",
+                "source": "misc_node_jmYXnP0C9k",
+                "target": "misc_node_yhpw_ECp-T",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": -5,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "river",
+                    "reconcileId": "",
+                    "parallelIndex": -1,
+                    "river": {
+                        "color": [
+                            "shanghai",
+                            "river",
+                            "#B9E3F9",
+                            "#fff"
+                        ],
+                        "width": 50
+                    }
+                }
+            },
+            {
+                "key": "line_lZC_S0oUT0",
+                "source": "misc_node_dFJqIHqprc",
+                "target": "misc_node_yhpw_ECp-T",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": -5,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "river",
+                    "reconcileId": "",
+                    "parallelIndex": -1,
+                    "river": {
+                        "color": [
+                            "shanghai",
+                            "river",
+                            "#B9E3F9",
+                            "#fff"
+                        ],
+                        "width": 300
+                    }
+                }
+            }
+        ]
+    },
+    "svgViewBoxZoom": 76.81997118468792,
+    "svgViewBoxMin": {
+        "x": 376.26864647647585,
+        "y": -537.1695217535655
+    },
+    "version": 84,
+    "images": []
+}

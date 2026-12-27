@@ -27,9 +27,7 @@ export type EdgeAttributes = {
 
 export const sanityCheck = async () => {
     const detailsEls = await readIssueBody();
-    const { param, type } = parseDetailsEl(detailsEls);
-
-    if (type !== 'real_world') return;
+    const { param } = parseDetailsEl(detailsEls);
 
     let g; // MultiDirectedGraph<any, any, EdgeAttributes>
     try {

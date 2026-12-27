@@ -25,7 +25,7 @@ export const TemplateCard = (props: {
         <Card className={classes.card} withBorder>
             <Card.Section>
                 {/* Using native img due to: https://bugzilla.mozilla.org/show_bug.cgi?id=1647077 */}
-                {type === 'real_world' || type === 'fantasy' ? (
+                {type === 'real_world' ? (
                     <Image
                         width="300"
                         height="300"
@@ -52,7 +52,7 @@ export const TemplateCard = (props: {
                 </Title>
             </Group>
             <Group>
-                {type === 'real_world' || type === 'fantasy' ? (
+                {type === 'real_world' ? (
                     <Avatar.Group>
                         {(metadata as Gallery[string]).contributors.map(contributor => (
                             <Avatar

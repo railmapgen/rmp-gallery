@@ -1,15 +1,16 @@
 import { createSlice, PayloadAction } from '@reduxjs/toolkit';
 import { Gallery } from '../../util/constant';
 
+export type UserRole = 'USER' | 'ADMIN' | 'APPSTORE_TEST';
+
 interface AppState {
     realWorld: Gallery;
-    fantasy: Gallery;
     logins: {
         realWorld: { [id in string]: string };
-        fantasy: { [id in string]: string };
     };
     serverUsers: { [id in number]: string };
     rmtToken?: string;
+    userRole: UserRole;
 }
 
 const initialState: AppState = {
@@ -20,12 +21,11 @@ const initialState: AppState = {
             lastUpdateOn: 1683810518708,
         },
     },
-    fantasy: {},
     logins: {
         realWorld: {},
-        fantasy: {},
     },
     serverUsers: [],
+    userRole: 'USER',
 };
 
 const appSlice = createSlice({
@@ -34,9 +34,6 @@ const appSlice = createSlice({
     reducers: {
         setRealWorld: (state, action: PayloadAction<Gallery>) => {
             state.realWorld = action.payload;
-        },
-        setFantasy: (state, action: PayloadAction<Gallery>) => {
-            state.fantasy = action.payload;
         },
         setLogins: (state, action: PayloadAction<AppState['logins']>) => {
             state.logins = action.payload;
@@ -50,8 +47,11 @@ const appSlice = createSlice({
         removeRmtToken: state => {
             state.rmtToken = undefined;
         },
+        setUserRole: (state, action: PayloadAction<UserRole>) => {
+            state.userRole = action.payload;
+        },
     },
 });
 
-export const { setRealWorld, setFantasy, setLogins, setServerUsers, setRmtToken, removeRmtToken } = appSlice.actions;
+export const { setRealWorld, setLogins, setServerUsers, setRmtToken, removeRmtToken, setUserRole } = appSlice.actions;
 export default appSlice.reducer;

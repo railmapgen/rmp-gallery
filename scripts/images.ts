@@ -1,113 +1,196 @@
 // https://askubuntu.com/questions/1444962/how-do-i-install-firefox-in-wsl-when-it-requires-snap-but-snap-doesnt-work
 
-import { readdir, readFile, rm } from 'fs/promises';
+import { mkdir, readdir, readFile, rm } from 'fs/promises';
 import { homedir } from 'os';
 import { resolve } from 'path';
 
 import { Browser, Builder, By, Capabilities, until } from 'selenium-webdriver';
-import sharp from 'sharp';
 
-export const makeImage = async (filePath: string, svg = false) => {
+export interface MakeImageOptions {
+    downloadDir?: string;
+    timeoutMs?: number;
+    rmtToken?: string;
+}
+
+const DEFAULT_TIMEOUT_MS = 300_000;
+const AUTH_WAIT_TIMEOUT_MS = 30_000;
+
+export const makeImage = async (filePath: string, svg = false, options?: MakeImageOptions): Promise<Buffer> => {
+    const downloadDir = options?.downloadDir ?? resolve(homedir(), 'Downloads');
+    const timeoutMs = options?.timeoutMs ?? DEFAULT_TIMEOUT_MS;
+    await mkdir(downloadDir, { recursive: true });
+
     const capabilities = new Capabilities();
     capabilities.set('browserName', Browser.FIREFOX);
     // https://developer.mozilla.org/en-US/docs/Web/WebDriver/Capabilities/firefoxOptions
     capabilities.set('moz:firefoxOptions', {
         args: ['-headless'],
-        // increase localStorage size to allow super big saves
-        prefs: { 'dom.storage.default_quota': 102400 },
+        prefs: {
+            'browser.download.folderList': 2,
+            'browser.download.dir': downloadDir,
+            'browser.download.useDownloadDir': true,
+            'browser.helperApps.neverAsk.saveToDisk': 'image/svg+xml,image/png,application/octet-stream',
+            // increase localStorage size to allow super big saves
+            'dom.storage.default_quota': 102400,
+        },
     });
 
     const driver = await new Builder().withCapabilities(capabilities).build();
-    await driver.get('https://railmapgen.org/rmp/');
+    try {
+        await driver.get('https://railmapgen.org/rmp/');
 
-    const waitUntilNoVisibleModal = async () => {
-        await driver.wait(
-            async () => {
-                const containers = await driver.findElements(By.css('.chakra-modal__content-container'));
-                const visibleStates = await Promise.all(
-                    containers.map(container => container.isDisplayed().catch(() => false))
-                );
-                return visibleStates.every(isVisible => !isVisible);
-            },
-            120000,
-            'Timed out waiting for the RMP import modal to close.'
-        );
-    };
+        if (options?.rmtToken) {
+            await driver.executeScript(
+                "localStorage.setItem('rmg-home__account', JSON.stringify({ token: arguments[0] }));",
+                options.rmtToken
+            );
+            await driver.navigate().refresh();
 
-    const waitUntilElementReceivesClick = async (xpath: string) => {
-        await driver.wait(
-            async () => {
-                try {
-                    const element = await driver.findElement(By.xpath(xpath));
-                    return Boolean(
-                        await driver.executeScript(
-                            `
-                    const element = arguments[0];
-                    const rect = element.getBoundingClientRect();
-                    const x = rect.left + rect.width / 2;
-                    const y = rect.top + rect.height / 2;
-                    const topElement = document.elementFromPoint(x, y);
-                    return topElement === element || element.contains(topElement);
-                    `,
-                            element
-                        )
+            await driver.wait(
+                async () => {
+                    const raw = await driver.executeScript<string | null>(
+                        "return localStorage.getItem('rmp__loginState');"
                     );
-                } catch {
-                    return false;
-                }
-            },
-            120000,
-            `Timed out waiting for ${xpath} to receive clicks.`
-        );
-        return driver.findElement(By.xpath(xpath));
-    };
+                    if (!raw) return false;
+                    let parsed: { state?: string; activeSubscriptions?: Record<string, boolean> };
+                    try {
+                        parsed = JSON.parse(raw);
+                    } catch {
+                        return false;
+                    }
+                    if (parsed.state === 'expired') {
+                        throw new Error('RMT auth expired while verifying RMP_EXPORT subscription.');
+                    }
+                    return parsed.activeSubscriptions?.RMP_EXPORT === true;
+                },
+                AUTH_WAIT_TIMEOUT_MS,
+                'Timed out waiting for active RMP_EXPORT subscription.'
+            );
+        }
 
-    const uploadMenuButtonXPath = '//*[@id="upload_project"]';
-    await driver.wait(until.elementLocated(By.xpath(uploadMenuButtonXPath)), 10000);
-    await driver.findElement(By.xpath(uploadMenuButtonXPath)).sendKeys(filePath);
+        const waitUntilNoVisibleModal = async () => {
+            await driver.wait(
+                async () => {
+                    const containers = await driver.findElements(By.css('.chakra-modal__content-container'));
+                    const visibleStates = await Promise.all(
+                        containers.map(container => container.isDisplayed().catch(() => false))
+                    );
+                    return visibleStates.every(isVisible => !isVisible);
+                },
+                120_000,
+                'Timed out waiting for the RMP import modal to close.'
+            );
+        };
 
-    const confirmButtonXPath = '//*[@id="confirm_overwrite"]';
-    await driver.wait(until.elementLocated(By.xpath(confirmButtonXPath)), 10000);
-    await driver.findElement(By.xpath(confirmButtonXPath)).click();
+        const waitUntilElementReceivesClick = async (xpath: string) => {
+            await driver.wait(
+                async () => {
+                    try {
+                        const element = await driver.findElement(By.xpath(xpath));
+                        return Boolean(
+                            await driver.executeScript(
+                                `
+                        const element = arguments[0];
+                        const rect = element.getBoundingClientRect();
+                        const x = rect.left + rect.width / 2;
+                        const y = rect.top + rect.height / 2;
+                        const topElement = document.elementFromPoint(x, y);
+                        return topElement === element || element.contains(topElement);
+                        `,
+                                element
+                            )
+                        );
+                    } catch {
+                        return false;
+                    }
+                },
+                120_000,
+                `Timed out waiting for ${xpath} to receive clicks.`
+            );
+            return driver.findElement(By.xpath(xpath));
+        };
 
-    await waitUntilNoVisibleModal();
+        const selectOptionValue = async (selectXPath: string, value: string) => {
+            await driver.wait(until.elementLocated(By.xpath(selectXPath)), 30_000);
+            const selectEl = await driver.findElement(By.xpath(selectXPath));
+            await driver.executeScript(
+                `
+                const select = arguments[0];
+                const value = arguments[1];
+                const setter = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value').set;
+                setter.call(select, value);
+                select.dispatchEvent(new Event('change', { bubbles: true }));
+                `,
+                selectEl,
+                value
+            );
+        };
 
-    const downloadMenuButtonXPath = '//*[@id="menu-button-download"]';
-    await (await waitUntilElementReceivesClick(downloadMenuButtonXPath)).click();
+        const uploadMenuButtonXPath = '//*[@id="upload_project"]';
+        await driver.wait(until.elementLocated(By.xpath(uploadMenuButtonXPath)), 10_000);
+        await driver.findElement(By.xpath(uploadMenuButtonXPath)).sendKeys(filePath);
 
-    // https://stackoverflow.com/questions/75168142/how-to-choose-an-option-from-a-non-select-dropdown-menu-in-selenium-python
-    const exportImageButtonXPath =
-        "//button[contains(@class, 'chakra-menu__menuitem')][starts-with(@id, 'menu-list-download-menuitem-')][3]";
-    await driver.findElement(By.xpath(exportImageButtonXPath)).click();
+        const confirmButtonXPath = '//*[@id="confirm_overwrite"]';
+        await driver.wait(until.elementLocated(By.xpath(confirmButtonXPath)), 10_000);
+        await driver.findElement(By.xpath(confirmButtonXPath)).click();
 
-    if (svg) {
-        const dropdownXpath = '/html/body/div[7]/div[3]/div/section/div/div[1]/div/div/select';
-        await driver.findElement(By.xpath(dropdownXpath)).click();
-        const option2Xpath = '/html/body/div[7]/div[3]/div/section/div/div[1]/div/div/select/option[2]';
-        await driver.findElement(By.xpath(option2Xpath)).click();
+        await waitUntilNoVisibleModal();
+
+        const downloadMenuButtonXPath = '//*[@id="menu-button-download"]';
+        await (await waitUntilElementReceivesClick(downloadMenuButtonXPath)).click();
+
+        const exportImageItemXPath = '//*[@id="download_image"]';
+        await (await waitUntilElementReceivesClick(exportImageItemXPath)).click();
+
+        if (svg) {
+            await selectOptionValue(
+                "//section[contains(@class,'chakra-modal__content')]//select[option[@value='svg']]",
+                'svg'
+            );
+            await selectOptionValue(
+                "//section[contains(@class,'chakra-modal__content')]//select[option[@value='none']]",
+                'none'
+            );
+        }
+
+        const shareInfoInputXPath = "//input[@id='share_info']";
+        await driver.wait(until.elementLocated(By.xpath(shareInfoInputXPath)), 30_000);
+        const shareInfoInput = await driver.findElement(By.xpath(shareInfoInputXPath));
+        if (await shareInfoInput.isEnabled()) {
+            await driver
+                .findElement(
+                    By.xpath("//input[@id='share_info']/following-sibling::span[contains(@class,'chakra-checkbox__control')]")
+                )
+                .click();
+        }
+
+        // Click the checkbox control span directly so the terms link inside the label is never opened.
+        await driver
+            .findElement(
+                By.xpath("//input[@id='agree_terms']/following-sibling::span[contains(@class,'chakra-checkbox__control')]")
+            )
+            .click();
+
+        const downloadButtonXPath = '//*[@id="download_button"]';
+        await driver.findElement(By.xpath(downloadButtonXPath)).click();
+
+        const expectedExt = svg ? '.svg' : '.png';
+        const deadline = Date.now() + timeoutMs;
+        while (Date.now() < deadline) {
+            const files = await readdir(downloadDir);
+            const hasPartFile = files.some(name => name.endsWith('.part'));
+            const filename = files.find(name => name.startsWith('RMP_') && name.endsWith(expectedExt));
+            if (filename && !hasPartFile) {
+                const downloadedPath = resolve(downloadDir, filename);
+                const buffer = await readFile(downloadedPath);
+                await rm(downloadedPath);
+                return buffer;
+            }
+            await new Promise(r => setTimeout(r, 1000));
+        }
+
+        throw new Error(`No image generated after ${Math.round(timeoutMs / 1000)} secs.`);
+    } finally {
+        await driver.quit().catch(() => {});
     }
-
-    driver.findElement(By.xpath('/html/body/div[7]/div[3]/div/section/div/div[3]/label/span[2]')).click();
-    driver.findElement(By.xpath('/html/body/div[7]/div[3]/div/section/div/label[1]/span[1]')).click();
-
-    const downloadButtonXPath = '//*[@id="download_button"]';
-    await driver.findElement(By.xpath(downloadButtonXPath)).click();
-
-    let retry = 0;
-    while (retry < 3) {
-        retry += 1;
-        await new Promise(r => setTimeout(r, svg ? 5000 : 20000));
-        const files = await readdir(resolve(homedir(), 'Downloads'));
-        const filename = files.find(s => s.startsWith('RMP_') && s.endsWith(svg ? '.svg' : '.png'));
-        if (!filename) continue;
-
-        await driver.quit();
-        const filePath = resolve(homedir(), 'Downloads', filename);
-        const file = await readFile(filePath);
-        // remove the time named file, city named file will be created in issuebot
-        await rm(filePath);
-        return file;
-    }
-
-    throw new Error('No image generated after 60 secs.');
 };

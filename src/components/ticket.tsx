@@ -5,17 +5,17 @@ import { useRootSelector } from '../redux';
 import { GITHUB_ISSUE_HEADER, GITHUB_ISSUE_PREAMBLE, MetadataDetail } from '../util/constant';
 import { downloadAs, makeGitHubIssueDetails, readFileAsText } from '../util/utils';
 import MultiLangEntryCard from './multi-lang-entry-card';
-import { Button, Code, Divider, Group, Modal, NativeSelect, Stack, Text, Textarea, TextInput } from '@mantine/core';
+import { Button, Code, Divider, Group, Modal, Text, Textarea, TextInput } from '@mantine/core';
 import { RMPage, RMPageBody, RMPageFooter } from '@railmapgen/mantine-components';
 
 const JUSTIFY_REGEX = /^[a-zA-Z0-9.,&()!?:;'" -]+$/;
 
 export default function Ticket() {
     const {
-        state: { metadata: metadataParam, type, id },
+        state: { metadata: metadataParam, type },
     } = useLocation();
     const navigate = useNavigate();
-    const { realWorld: realWorldGallery, fantasy: fantasyGallery } = useRootSelector(state => state.app);
+    const { realWorld: realWorldGallery } = useRootSelector(state => state.app);
     const { t } = useTranslation();
 
     const handleBack = () => navigate('/');
@@ -26,26 +26,19 @@ export default function Ticket() {
     const [metadata, setMetadata] = React.useState<MetadataDetail>(metadataParam);
     const [param, setParam] = React.useState('');
     const cityName = metadata.name['en']?.replace(/[^A-Za-z0-9]/g, '').toLowerCase() ?? '';
-    const newOrUpdate =
-        type === 'real_world'
-            ? cityName in realWorldGallery
-                ? 'Update'
-                : 'New'
-            : id in fantasyGallery
-              ? 'Update'
-              : 'New';
+    const newOrUpdate = cityName in realWorldGallery ? 'Update' : 'New';
     const issueBody = [
         GITHUB_ISSUE_HEADER,
         GITHUB_ISSUE_PREAMBLE,
         makeGitHubIssueDetails('metadata', JSON.stringify(metadata, null, 4), {}),
         makeGitHubIssueDetails(type, param, {
             compress: 'none',
-            city: id ?? cityName,
+            city: cityName,
         }),
     ].join('\n\n');
     const manualSearchParams = new URLSearchParams({
         labels: 'resources',
-        title: `${type === 'real_world' ? 'Resources' : 'Donation'}: ${newOrUpdate} work of ${cityName}`,
+        title: `Resources: ${newOrUpdate} work of ${cityName}`,
     });
 
     const handleFileUpload = async (event: React.ChangeEvent<HTMLInputElement>) => {
@@ -81,42 +74,11 @@ export default function Ticket() {
         downloadAs(`${cityName}.txt`, 'application/json', issueBody);
         const fileParam = new URLSearchParams({
             labels: 'resources',
-            title: `${type === 'real_world' ? 'Resources' : 'Donation'}: ${newOrUpdate} work of ${cityName}`,
+            title: `Resources: ${newOrUpdate} work of ${cityName}`,
             body: [GITHUB_ISSUE_HEADER, GITHUB_ISSUE_PREAMBLE, ''].join('\n\n'),
         });
         window.open('https://github.com/railmapgen/rmp-gallery/issues/new?' + fileParam.toString(), '_blank');
     };
-
-    const [donationDate, setDonationDate] = React.useState(new Date());
-    const [donationChannel, setDonationChannel] = React.useState('');
-    React.useEffect(() => {
-        if (type === 'fantasy') setMetadata({ ...metadata, reference: `${donationChannel},${donationDate}` });
-    }, [donationDate, donationChannel]);
-    const fantasyFields = [
-        // legacy fields for reference only
-        {
-            type: 'input',
-            label: t('ticket.earlyBirdIssue'),
-            placeholder: t('ticket.earlyBirdIssuePlaceHolder'),
-            value: metadata.earlyBirdIssue ?? '',
-            isDisabled: id !== undefined,
-            onChange: (value: string) => setMetadata({ ...metadata, earlyBirdIssue: value }),
-            minW: 250,
-            hidden: true,
-        },
-        {
-            type: 'input',
-            label: t('ticket.personalizedLink'),
-            placeholder: t('ticket.personalizedLinkPlaceHolder'),
-            // Enforce a valid personalized link.
-            validator: (val: string) => /^[a-zA-Z0-9]{5,20}$/.test(val),
-            value: id ?? metadata.personalizedLink ?? '',
-            isDisabled: id !== undefined,
-            onChange: (value: string) => setMetadata({ ...metadata, personalizedLink: value }),
-            minW: 250,
-            hidden: true,
-        },
-    ];
 
     return (
         <RMPage w={{ base: '100%', sm: 600 }} style={{ alignSelf: 'center' }}>
@@ -151,53 +113,6 @@ export default function Ticket() {
                                     : undefined
                             }
                         />
-                    </>
-                )}
-                {type === 'fantasy' && (
-                    <>
-                        <Group gap="xs" grow>
-                            <TextInput
-                                type="date"
-                                label={t('ticket.donationDate')}
-                                value={donationDate.toJSON().slice(0, 10)}
-                                onChange={({ currentTarget: { value } }) => setDonationDate(new Date(value))}
-                            />
-                            <NativeSelect
-                                label={t('ticket.donation')}
-                                data={['', 'Open Collective', '爱发电']}
-                                value={donationChannel}
-                                onChange={({ currentTarget: { value } }) => setDonationChannel(value)}
-                                disabled={id !== undefined}
-                            />
-                        </Group>
-                        <Group gap="xs" grow>
-                            <NativeSelect
-                                label={t('ticket.remainingUpdateCount')}
-                                data={[
-                                    { value: '0', label: t('donation.noUpdates') },
-                                    { value: '-1', label: t('donation.unlimitedUpdates') },
-                                ]}
-                                value={metadata.remainingUpdateCount}
-                                onChange={({ currentTarget: { value } }) =>
-                                    setMetadata(prevState => ({
-                                        ...prevState,
-                                        remainingUpdateCount: Number(value),
-                                    }))
-                                }
-                                disabled={id !== undefined}
-                            />
-                            <TextInput
-                                label={t('ticket.reasonOptional')}
-                                placeholder={t('ticket.reasonPlaceHolder')}
-                                value={metadata.justification}
-                                onChange={({ currentTarget: { value } }) =>
-                                    setMetadata(prevState => ({
-                                        ...prevState,
-                                        justification: value,
-                                    }))
-                                }
-                            />
-                        </Group>
                     </>
                 )}
                 <MultiLangEntryCard
@@ -251,9 +166,6 @@ export default function Ticket() {
                             metadata.reference === '' ||
                             (type === 'real_world' &&
                                 (metadata.justification === '' || !JUSTIFY_REGEX.test(metadata.justification))) ||
-                            (type === 'fantasy' &&
-                                metadata.personalizedLink &&
-                                !/^[a-zA-Z0-9]{5,20}$/.test(metadata.personalizedLink)) ||
                             (Object.keys(metadata.desc).length > 0 && !('en' in metadata.desc)) ||
                             cityName === ''
                         }

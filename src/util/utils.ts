@@ -10,7 +10,7 @@ export const readFileAsText = (file: File) => {
 };
 
 export const makeGitHubIssueDetails = (
-    type: 'metadata' | 'real_world' | 'fantasy',
+    type: 'metadata' | 'real_world',
     data: string,
     attrs: Record<string, string>
 ): string => {

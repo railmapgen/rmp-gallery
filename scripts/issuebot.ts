@@ -8,11 +8,7 @@ import { parseDetailsEl, readIssueBody, rebuildTypeJSON } from './common.ts';
 import { Metadata, MetadataDetail } from './constants.ts';
 import { makeImage } from './images.ts';
 
-const makeMetadataWithUpdateHistory = async (
-    cityName: string,
-    metadataDetail: MetadataDetail,
-    type: 'real_world' | 'fantasy'
-) => {
+const makeMetadataWithUpdateHistory = async (cityName: string, metadataDetail: MetadataDetail) => {
     const { justification, ...metadataWithoutJustification } = metadataDetail;
     const metadata = structuredClone(metadataWithoutJustification) as Metadata;
 
@@ -21,17 +17,7 @@ const makeMetadataWithUpdateHistory = async (
     if (existsSync(oldMetadataFilePath)) {
         const oldMetadataFile = await readFile(oldMetadataFilePath, { encoding: 'utf-8' });
         const oldMetadata = JSON.parse(oldMetadataFile) as Metadata;
-
-        if (type === 'fantasy' && oldMetadata.remainingUpdateCount! === 0)
-            throw new Error('This work can not be changed.');
-
         updateHistory.push(...structuredClone(oldMetadata.updateHistory));
-
-        if (type === 'fantasy') {
-            // overwrite previous donation date and expiration date
-            metadata.reference = oldMetadata.reference;
-            metadata.expireOn = oldMetadata.expireOn;
-        }
     }
     updateHistory.push({
         id: parseInt(process.env.USER_ID!),
@@ -40,17 +26,6 @@ const makeMetadataWithUpdateHistory = async (
         time: Date.now(),
     });
     metadata.updateHistory = updateHistory;
-
-    // new template under fantasy type
-    if (type === 'fantasy' && updateHistory.length === 1 && metadata.expireOn === undefined) {
-        const now = new Date();
-        // extra 4 days in case of delay
-        const nextYear = now.setUTCDate(now.getUTCDate() + 366 + 4);
-        metadata.expireOn = nextYear;
-
-        if (metadata.remainingUpdateCount !== 0 && metadata.remainingUpdateCount !== -1)
-            throw new Error('remainingUpdateCount is invalid.');
-    }
 
     return metadata;
 };
@@ -62,13 +37,11 @@ export const main = async () => {
     if (!existsSync(resolve('..', 'public', 'resources'))) await mkdir(resolve('..', 'public', 'resources'));
     if (!existsSync(resolve('..', 'public', 'resources', 'real_world')))
         await mkdir(resolve('..', 'public', 'resources', 'real_world'));
-    if (!existsSync(resolve('..', 'public', 'resources', 'fantasy')))
-        await mkdir(resolve('..', 'public', 'resources', 'fantasy'));
     await writeFile(resolve('..', 'public', 'resources', type, `${cityName}.json`), JSON.stringify(param, null, 4), {
         encoding: 'utf-8',
     });
 
-    const metadata = await makeMetadataWithUpdateHistory(cityName, metadataDetail, type);
+    const metadata = await makeMetadataWithUpdateHistory(cityName, metadataDetail);
     if (!existsSync(resolve('..', 'public', 'resources', 'metadata')))
         await mkdir(resolve('..', 'public', 'resources', 'metadata'));
     await writeFile(

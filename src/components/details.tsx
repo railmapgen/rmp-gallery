@@ -16,6 +16,7 @@ import {
 } from 'react-icons/md';
 import { useNavigate } from 'react-router-dom';
 import { useRootSelector } from '../redux';
+import { UserRole } from '../redux/app/app-slice';
 import {
     DesignerDetails,
     DesignerDetailsResponse,
@@ -62,7 +63,7 @@ const emptyMetadata: Metadata = {
 const DetailsModal = (props: {
     city: string;
     type: TabType;
-    userRole: 'USER' | 'ADMIN';
+    userRole: UserRole;
     isOpen: boolean;
     onClose: () => void;
     masterMode?: MasterMode;
@@ -103,7 +104,7 @@ const DetailsModal = (props: {
         const loadDetails = async () => {
             setIsLoadingDetails(true);
             try {
-                if (type === 'real_world' || type === 'fantasy') {
+                if (type === 'real_world') {
                     const res = await fetch(`resources/metadata/${city}.json`);
                     const data = await res.json();
                     if (active) setMetadata({ ...data, justification: '' });
@@ -144,9 +145,9 @@ const DetailsModal = (props: {
     }, [city, type, rmtToken, isOpen]);
 
     const handleEditRmp = () => {
-        if (type === 'real_world' || type === 'fantasy') {
+        if (type === 'real_world') {
             const metadataCopy = structuredClone(metadata);
-            const metadataDetail = (({ updateHistory, expireOn, ...rest }: Metadata) => ({
+            const metadataDetail = (({ updateHistory, ...rest }: Metadata) => ({
                 ...rest,
                 justification: '',
             }))(metadataCopy as Metadata) as MetadataDetail;
@@ -161,7 +162,7 @@ const DetailsModal = (props: {
         }
     };
     const handleOpenTemplate = () => {
-        if (type === 'real_world' || type === 'fantasy') {
+        if (type === 'real_world') {
             CHN.postMessage({ event: RMP_GALLERY_CHANNEL_EVENT, data: city });
             rmgRuntime.sendNotification({
                 title: t('Success'),
@@ -250,7 +251,7 @@ const DetailsModal = (props: {
 
     return (
         <Modal opened={isOpen} onClose={onClose} title={t('details.title')} size="100%">
-            {type === 'real_world' || type === 'fantasy' ? (
+            {type === 'real_world' ? (
                 <a href={`resources/thumbnails/${city}.png`} target="_blank" rel="noopener noreferrer">
                     <Image src={`resources/thumbnails/${city}.png`} alt={city} className={classes.image} />
                 </a>
@@ -263,7 +264,7 @@ const DetailsModal = (props: {
             </Title>
             <Text>{translateName(metadata.desc)}</Text>
 
-            {type === 'real_world' || type === 'fantasy' ? (
+            {type === 'real_world' ? (
                 <>
                     <Title order={5} size="h5" my="sm">
                         {t('details.updateHistory')}
@@ -275,8 +276,7 @@ const DetailsModal = (props: {
                             itemLabel: classes['list-item-label'],
                         }}
                     >
-                        {(type === 'real_world' || type === 'fantasy') &&
-                            (metadata as Metadata).updateHistory &&
+                        {(metadata as Metadata).updateHistory &&
                             (metadata as Metadata).updateHistory.map(entry => (
                                 <List.Item
                                     key={entry.issueNumber}
@@ -331,13 +331,6 @@ const DetailsModal = (props: {
                 </List>
             )}
 
-            {type === 'fantasy' && (
-                <Text mt={3}>
-                    {t('details.expireOn')}
-                    {new Date((metadata as Metadata).expireOn ?? 0).toLocaleDateString(i18n.resolvedLanguage)}
-                </Text>
-            )}
-
             <Group gap="xs" className={classes.footer}>
                 {isMasterImport ? (
                     <Tooltip label={t('Import')}>
@@ -381,10 +374,7 @@ const DetailsModal = (props: {
                             <ActionIcon
                                 aria-label={t('details.edit')}
                                 variant="default"
-                                disabled={
-                                    (type === 'fantasy' && ((metadata as Metadata).remainingUpdateCount ?? 0) === 0) ||
-                                    type === 'designer'
-                                }
+                                disabled={type === 'designer'}
                                 onClick={handleEditRmp}
                             >
                                 <MdOutlineEdit />
@@ -420,7 +410,7 @@ const DetailsModal = (props: {
                             </Menu>
                         )}
                         <Tooltip label={t('details.download')}>
-                            {type === 'real_world' || type === 'fantasy' ? (
+                            {type === 'real_world' ? (
                                 <ActionIcon
                                     component="a"
                                     variant="default"

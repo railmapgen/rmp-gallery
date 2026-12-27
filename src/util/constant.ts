@@ -13,35 +13,20 @@ export const GITHUB_ISSUE_HEADER = 'Hi RMP team! I would like to contribute to t
 export const GITHUB_ISSUE_PREAMBLE = '**Paste or Upload below. They are meant for BOTS ONLY!!!**';
 
 export const RMT_SERVER = 'https://railmapgen.org/v1';
+export const ASSET_BASE = import.meta.env.VITE_FANTASY_ASSET_BASE ?? 'https://gallery.railmapgen.org';
+export const OPEN_ACCOUNT_SAVES = 'OPEN_ACCOUNT_SAVES';
 
 export interface MetadataDetail {
     name: Translation;
     desc: Translation;
     reference: string;
     justification: string;
-    earlyBirdIssue?: string;
-    personalizedLink?: string;
-    /**
-     * 0 for no updates, -1 for unlimited updates.
-     * Must exists in fantasy works.
-     */
-    remainingUpdateCount?: number;
 }
 
 export interface Metadata {
     name: Translation;
     desc: Translation;
     reference: string;
-    /**
-     * The unix timestamp of expiration.
-     * Must exists in fantasy works.
-     */
-    expireOn?: number;
-    /**
-     * 0 for no updates, -1 for unlimited updates.
-     * Must exists in fantasy works.
-     */
-    remainingUpdateCount?: number;
     updateHistory: {
         id: number;
         issueNumber: number;

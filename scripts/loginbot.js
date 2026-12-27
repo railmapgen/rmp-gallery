@@ -31,7 +31,6 @@ export const makeLogins = async () => {
 
     const logins = {
         realWorld: await getLoginsByType('real_world', cachedLogins),
-        fantasy: await getLoginsByType('fantasy', cachedLogins),
     };
 
     await writeFile(loginPath, JSON.stringify(logins, null, 4), {

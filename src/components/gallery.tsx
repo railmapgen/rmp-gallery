@@ -2,12 +2,11 @@ import classes from './gallery.module.css';
 import rmgRuntime from '@railmapgen/rmg-runtime';
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { IoMdHeart } from 'react-icons/io';
 import { MdAdd, MdOutlineAutoAwesome, MdOutlineWarning } from 'react-icons/md';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 
 import { useRootDispatch, useRootSelector } from '../redux';
-import { setFantasy, setLogins, setRealWorld } from '../redux/app/app-slice';
+import { setLogins, setRealWorld, setUserRole } from '../redux/app/app-slice';
 import {
     Designer,
     DesignerMetadata,
@@ -22,6 +21,7 @@ import {
 } from '../util/constant';
 import { decompressFromBase64 } from '../util/utils';
 import DetailsModal from './details';
+import FantasyList from './fantasy/fantasy-list';
 import { TemplateCard } from './template-card';
 import {
     ActionIcon,
@@ -73,14 +73,14 @@ export const parseMasterGalleryParams = (
 
 export default function GalleryView() {
     const navigate = useNavigate();
+    const [searchParams, setSearchParams] = useSearchParams();
     const dispatch = useRootDispatch();
     const { t } = useTranslation();
 
-    const { realWorld, fantasy, logins, serverUsers, rmtToken } = useRootSelector(state => state.app);
+    const { realWorld, logins, rmtToken, userRole } = useRootSelector(state => state.app);
     const [designerPublic, setDesignerPublic] = React.useState<Designer>({});
     const [designerAdmin, setDesignerAdmin] = React.useState<Designer>({});
     const [designerUser, setDesignerUser] = React.useState<Designer>({});
-    const [userRole, setUserRole] = React.useState<'USER' | 'ADMIN'>('USER');
 
     const initialParams = React.useMemo(
         () => parseMasterGalleryParams(typeof window !== 'undefined' ? window.location.href : ''),
@@ -89,7 +89,14 @@ export default function GalleryView() {
     const [masterMode] = React.useState<MasterMode>(initialParams.masterMode);
     const [requestId] = React.useState<string | null>(initialParams.requestId);
     const isMasterImport = masterMode !== 'none';
-    const [type, setType] = React.useState<TabType>(initialParams.tab ?? 'real_world');
+    const rawUrlTab = searchParams.get('tab');
+    const urlTab =
+        rawUrlTab &&
+        TAB_TYPES.includes(rawUrlTab as TabType) &&
+        !(isMasterImport && (rawUrlTab === 'real_world' || rawUrlTab === 'fantasy'))
+            ? (rawUrlTab as TabType)
+            : undefined;
+    const type: TabType = urlTab ?? initialParams.tab ?? 'real_world';
     const [city, setCity] = React.useState('shanghai');
     const [isDetailsModalOpen, setIsDetailsModalOpen] = React.useState(false);
     const handleDetails = (city: string) => {
@@ -111,8 +118,6 @@ export default function GalleryView() {
                     type,
                 },
             });
-        } else if (type === 'fantasy') {
-            navigate('/donation');
         } else {
             if (rmgRuntime.isStandaloneWindow()) {
                 window.open('/rmp-designer/#/new', '_blank');
@@ -172,15 +177,17 @@ export default function GalleryView() {
         if (rep.status !== 200) {
             return;
         }
-        const { userRole, data: res } = await rep.json();
+        const { userRole: fetchedRole, data: res } = await rep.json();
 
         const user: Designer = {};
         res.forEach((p: DesignerResponse) => {
             user[`${p.id}`] = designerSetItem(p);
         });
         setDesignerUser(user);
-        setUserRole(userRole);
-        if (userRole === 'ADMIN') {
+        if (fetchedRole === 'USER' || fetchedRole === 'ADMIN' || fetchedRole === 'APPSTORE_TEST') {
+            dispatch(setUserRole(fetchedRole));
+        }
+        if (fetchedRole === 'ADMIN') {
             await fetchServerAdmin();
         }
         return;
@@ -212,15 +219,11 @@ export default function GalleryView() {
         fetch('resources/real_world.json')
             .then(res => res.json() as Promise<Gallery>)
             .then(data => dispatch(setRealWorld(data)));
-        fetch('resources/fantasy.json')
-            .then(res => res.json() as Promise<Gallery>)
-            .then(data => dispatch(setFantasy(data)));
         fetch('resources/logins.json')
             .then(
                 res =>
                     res.json() as Promise<{
                         realWorld: { [id in string]: string };
-                        fantasy: { [id in string]: string };
                     }>
             )
             .then(data => dispatch(setLogins(data)));
@@ -238,19 +241,26 @@ export default function GalleryView() {
 
     const sortByOptions = [
         { value: 'alphabetical', label: t('gallery.sortBy.alphabetical') },
-        ...(type !== 'fantasy' ? [{ value: 'update_time', label: t('gallery.sortBy.updateTime') }] : []),
+        { value: 'update_time', label: t('gallery.sortBy.updateTime') },
     ];
     const REAL_WORLD_AUTHOR_OPTIONS = Object.entries(logins.realWorld).map(([value, label]) => ({ value, label }));
-    const FANTASY_AUTHOR_OPTIONS = Object.entries(logins.fantasy).map(([value, label]) => ({ value, label }));
 
     const handleTabChange = (tab: TabType) => {
-        setType(tab);
         setSortBy(tab === 'real_world' || tab === 'designer' ? 'alphabetical' : 'update_time');
+        const next = new URLSearchParams(searchParams);
+        next.set('tab', tab);
+        if (tab !== 'fantasy') {
+            next.delete('page');
+            next.delete('q');
+            next.delete('sort');
+            next.delete('author');
+        }
+        setSearchParams(next);
     };
 
     const tabs: { value: TabType; label: string; data: Gallery | Designer; disabled?: boolean; hidden?: boolean }[] = [
         { value: 'real_world', label: t('gallery.type.realWorld'), data: realWorld, disabled: isMasterImport },
-        { value: 'fantasy', label: t('gallery.type.fantasy'), data: fantasy, disabled: isMasterImport },
+        { value: 'fantasy', label: t('gallery.type.fantasy'), data: {}, disabled: isMasterImport },
         { value: 'designer', label: t('gallery.type.designer'), data: designerPublic },
         { value: 'user', label: t('gallery.type.user'), data: designerUser },
         { value: 'admin', label: t('gallery.type.admin'), data: designerAdmin, hidden: userRole !== 'ADMIN' },
@@ -277,44 +287,130 @@ export default function GalleryView() {
                 </Tabs.List>
                 {tabs.map(({ value, data }) => (
                     <Tabs.Panel key={value} value={value}>
-                        {value === 'real_world' && (
+                        {value === 'fantasy' ? (
+                            <FantasyList />
+                        ) : (
                             <>
-                                <div className={classes['global-alert']} role="status">
-                                    <MdOutlineAutoAwesome className={classes['global-alert-icon']} />
-                                    <strong className={classes['global-alert-title']}>
-                                        {t('gallery.aiReview.title')}
-                                    </strong>
-                                    <span>{t('gallery.aiReview.content')}</span>
-                                    <Anchor
-                                        c="inherit"
-                                        href={t('gallery.aiReview.linkHref')}
-                                        target="_blank"
-                                        rel="noreferrer"
-                                    >
-                                        {t('gallery.aiReview.linkText')}
-                                    </Anchor>
-                                </div>
-                                <Notification
-                                    icon={<MdOutlineWarning />}
-                                    color="yellow"
-                                    title={t('gallery.warning')}
-                                    withCloseButton={false}
-                                    withBorder
-                                    className={classes.notification}
-                                >
-                                    {t('gallery.noTravelAdvice')}
-                                </Notification>
+                                {value === 'real_world' && (
+                                    <>
+                                        <div className={classes['global-alert']} role="status">
+                                            <MdOutlineAutoAwesome className={classes['global-alert-icon']} />
+                                            <strong className={classes['global-alert-title']}>
+                                                {t('gallery.aiReview.title')}
+                                            </strong>
+                                            <span>{t('gallery.aiReview.content')}</span>
+                                            <Anchor
+                                                c="inherit"
+                                                href={t('gallery.aiReview.linkHref')}
+                                                target="_blank"
+                                                rel="noreferrer"
+                                            >
+                                                {t('gallery.aiReview.linkText')}
+                                            </Anchor>
+                                        </div>
+                                        <Notification
+                                            icon={<MdOutlineWarning />}
+                                            color="yellow"
+                                            title={t('gallery.warning')}
+                                            withCloseButton={false}
+                                            withBorder
+                                            className={classes.notification}
+                                        >
+                                            {t('gallery.noTravelAdvice')}
+                                        </Notification>
+                                        <RMSection>
+                                            <RMSectionHeader>
+                                                <Title order={2} size="h3">
+                                                    {t('gallery.editorSelected')}
+                                                </Title>
+                                            </RMSectionHeader>
+                                            <SimpleGrid cols={{ base: 1, xs: 1, sm: 2, md: 3, lg: 4, xl: 5 }}>
+                                                {['shanghai', 'guangzhou', 'hongkong', 'beijing']
+                                                    .map(id => ({ id, metadata: data[id] }))
+                                                    .filter(({ metadata }) => metadata !== undefined)
+                                                    .map(({ id, metadata }) => (
+                                                        <TemplateCard
+                                                            key={`${type}+${id}`}
+                                                            type={type}
+                                                            id={id}
+                                                            metadata={metadata}
+                                                            handleDetails={handleDetails}
+                                                        />
+                                                    ))}
+                                            </SimpleGrid>
+                                        </RMSection>
+                                    </>
+                                )}
                                 <RMSection>
                                     <RMSectionHeader>
                                         <Title order={2} size="h3">
-                                            {t('gallery.editorSelected')}
+                                            {t('gallery.all')}
                                         </Title>
+                                        <Group ml="auto">
+                                            <TextInput
+                                                label={t('gallery.filterName')}
+                                                value={filterName}
+                                                onChange={({ currentTarget: { value } }) => setFilterName(value)}
+                                            />
+                                            {value === 'real_world' && (
+                                                <Select
+                                                    label={t('gallery.filterAuthor')}
+                                                    value={filterID}
+                                                    onChange={value => setFilterID(value)}
+                                                    data={REAL_WORLD_AUTHOR_OPTIONS}
+                                                    clearable
+                                                    searchable
+                                                />
+                                            )}
+                                            {(value === 'designer' || value === 'admin') && (
+                                                <Select
+                                                    label={t('gallery.filterAuthor')}
+                                                    value={filterIDServer}
+                                                    onChange={value => setFilterID(value)}
+                                                    data={[]}
+                                                    clearable
+                                                    searchable
+                                                />
+                                            )}
+                                            <NativeSelect
+                                                label={t('gallery.sortBy.label')}
+                                                value={sortBy}
+                                                onChange={({ currentTarget: { value } }) =>
+                                                    setSortBy(value as 'alphabetical' | 'update_time')
+                                                }
+                                                data={sortByOptions}
+                                            />
+                                        </Group>
                                     </RMSectionHeader>
                                     <SimpleGrid cols={{ base: 1, xs: 1, sm: 2, md: 3, lg: 4, xl: 5 }}>
-                                        {['shanghai', 'guangzhou', 'hongkong', 'beijing']
-                                            .map(id => ({ id, metadata: data[id] }))
-                                            .filter(({ metadata }) => metadata !== undefined)
-                                            .map(({ id, metadata }) => (
+                                        {Object.entries(data)
+                                            .filter(([_, metadata]) =>
+                                                !filterID || value !== 'real_world'
+                                                    ? true
+                                                    : metadata.contributors.includes(filterID)
+                                            )
+                                            .filter(([_, metadata]) =>
+                                                filterIDServer === null || value === 'real_world' || value === 'user'
+                                                    ? true
+                                                    : (metadata as DesignerMetadata).userId === Number(filterIDServer)
+                                            )
+                                            .filter(([_, metadata]) =>
+                                                filterName === ''
+                                                    ? true
+                                                    : Object.values(metadata.name)
+                                                          .map(_ => (_ as string).toLowerCase())
+                                                          .join()
+                                                          .includes(filterName.toLowerCase())
+                                            )
+                                            .sort((a, b) =>
+                                                // https://stackoverflow.com/questions/59773396/why-array-prototype-sort-has-different-behavior-in-chrome
+                                                sortBy === 'alphabetical'
+                                                    ? a[1].name.en.toLowerCase() > b[1].name.en.toLowerCase()
+                                                        ? 1
+                                                        : -1
+                                                    : b[1].lastUpdateOn - a[1].lastUpdateOn
+                                            )
+                                            .map(([id, metadata]) => (
                                                 <TemplateCard
                                                     key={`${type}+${id}`}
                                                     type={type}
@@ -323,114 +419,15 @@ export default function GalleryView() {
                                                     handleDetails={handleDetails}
                                                 />
                                             ))}
+                                        <Affix position={{ bottom: 20, right: 20 }} onClick={handleNew} zIndex={3}>
+                                            <ActionIcon aria-label={t('New')} size="xl" variant="filled">
+                                                <MdAdd />
+                                            </ActionIcon>
+                                        </Affix>
                                     </SimpleGrid>
                                 </RMSection>
                             </>
                         )}
-                        <RMSection>
-                            <RMSectionHeader>
-                                <Title order={2} size="h3">
-                                    {t('gallery.all')}
-                                </Title>
-                                <Group ml="auto">
-                                    <TextInput
-                                        label={t('gallery.filterName')}
-                                        value={filterName}
-                                        onChange={({ currentTarget: { value } }) => setFilterName(value)}
-                                    />
-                                    {(value === 'real_world' || value === 'fantasy') && (
-                                        <Select
-                                            label={t('gallery.filterAuthor')}
-                                            value={filterID}
-                                            onChange={value => setFilterID(value)}
-                                            data={
-                                                value === 'real_world'
-                                                    ? REAL_WORLD_AUTHOR_OPTIONS
-                                                    : FANTASY_AUTHOR_OPTIONS
-                                            }
-                                            clearable
-                                            searchable
-                                        />
-                                    )}
-                                    {(value === 'designer' || value === 'admin') && (
-                                        <Select
-                                            label={t('gallery.filterAuthor')}
-                                            value={filterIDServer}
-                                            onChange={value => setFilterID(value)}
-                                            data={[]}
-                                            clearable
-                                            searchable
-                                        />
-                                    )}
-                                    {value !== 'fantasy' && (
-                                        <NativeSelect
-                                            label={t('gallery.sortBy.label')}
-                                            value={sortBy}
-                                            onChange={({ currentTarget: { value } }) =>
-                                                setSortBy(value as 'alphabetical' | 'update_time')
-                                            }
-                                            data={sortByOptions}
-                                        />
-                                    )}
-                                </Group>
-                            </RMSectionHeader>
-                            <SimpleGrid cols={{ base: 1, xs: 1, sm: 2, md: 3, lg: 4, xl: 5 }}>
-                                {Object.entries(data)
-                                    .filter(([_, metadata]) =>
-                                        !filterID ||
-                                        type === 'designer' ||
-                                        type === 'admin' ||
-                                        type === 'user' ||
-                                        !['real_world', 'fantasy'].includes(value) // designer, user, admin should never filter by contributor
-                                            ? true
-                                            : metadata.contributors.includes(filterID)
-                                    )
-                                    .filter(([_, metadata]) =>
-                                        filterIDServer === null ||
-                                        type === 'real_world' ||
-                                        type === 'fantasy' ||
-                                        type === 'user' ||
-                                        ['real_world', 'fantasy'].includes(value) // real_world, fantasy should never filter by server user
-                                            ? true
-                                            : (metadata as DesignerMetadata).userId === Number(filterIDServer)
-                                    )
-                                    .filter(([_, metadata]) =>
-                                        filterName === ''
-                                            ? true
-                                            : Object.values(metadata.name)
-                                                  .map(_ => (_ as string).toLowerCase())
-                                                  .join()
-                                                  .includes(filterName.toLowerCase())
-                                    )
-                                    .sort((a, b) =>
-                                        // https://stackoverflow.com/questions/59773396/why-array-prototype-sort-has-different-behavior-in-chrome
-                                        sortBy === 'alphabetical'
-                                            ? a[1].name.en.toLowerCase() > b[1].name.en.toLowerCase()
-                                                ? 1
-                                                : -1
-                                            : b[1].lastUpdateOn - a[1].lastUpdateOn
-                                    )
-                                    .map(([id, metadata]) => (
-                                        <TemplateCard
-                                            key={`${type}+${id}`}
-                                            type={type}
-                                            id={id}
-                                            metadata={metadata}
-                                            handleDetails={handleDetails}
-                                        />
-                                    ))}
-                                <Affix position={{ bottom: 20, right: 20 }} onClick={handleNew} zIndex={3}>
-                                    <ActionIcon
-                                        aria-label={t('New')}
-                                        size="xl"
-                                        color={type === 'fantasy' ? 'red' : undefined}
-                                        variant="filled"
-                                    >
-                                        {type === 'fantasy' ? <IoMdHeart /> : <MdAdd />}
-                                    </ActionIcon>
-                                </Affix>
-                            </SimpleGrid>
-                        </RMSection>
                     </Tabs.Panel>
                 ))}
             </Tabs>

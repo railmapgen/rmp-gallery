@@ -1,0 +1,24 @@
+name: Report fantasy work
+description: Report inappropriate content or copyright issues in a fantasy rail map work.
+labels: ["fantasy-report"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Report category
+      description: Please select the reason for reporting this work.
+      options:
+        - 违法违规
+        - 色情低俗
+        - 侵权
+        - 广告引流
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Please describe the issue and include the work link if it is not already in the issue title.
+    validations:
+      required: true

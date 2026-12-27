@@ -1,0 +1,42 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.thumbnail {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background: light-dark(var(--mantine-color-gray-1), var(--mantine-color-dark-6));
+    color: var(--mantine-color-dimmed);
+    text-align: center;
+    padding: var(--mantine-spacing-md);
+}
+
+.placeholder-square {
+    aspect-ratio: 1 / 1;
+}
+
+.placeholder-preview {
+    min-height: 240px;
+    border-radius: var(--mantine-radius-md);
+}
+
+.preview {
+    max-width: 100%;
+    border-radius: var(--mantine-radius-md);
+}
+
+.card-title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

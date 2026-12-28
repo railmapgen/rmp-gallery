@@ -25,6 +25,18 @@
                 "casingColor": "#d8ab62",
                 "color": "#f6d19b",
                 "widthScale": 1
+            },
+            "trunk": {
+                "enabled": true,
+                "casingColor": "#d97c60",
+                "color": "#f9b29c",
+                "widthScale": 1
+            },
+            "motorway": {
+                "enabled": true,
+                "casingColor": "#c25c70",
+                "color": "#e892a2",
+                "widthScale": 1
             }
         },
         "rails": {
@@ -3144,7 +3156,7 @@
                     "visible": true,
                     "zIndex": 5,
                     "x": -45.74,
-                    "y": 478.26,
+                    "y": 458.26,
                     "type": "bjsubway-int",
                     "bjsubway-int": {
                         "names": [
@@ -3164,7 +3176,7 @@
                     "visible": true,
                     "zIndex": 5,
                     "x": -15.74,
-                    "y": 473.26,
+                    "y": 453.26,
                     "type": "text",
                     "text": {
                         "content": "换乘站",
@@ -3298,15 +3310,16 @@
                     "zIndex": 0,
                     "x": 910.97,
                     "y": 15,
-                    "type": "bjsubway-int",
-                    "bjsubway-int": {
+                    "type": "bjsubway-basic",
+                    "bjsubway-basic": {
                         "names": [
                             "雾开河大街",
                             "Wukaihe Dajie"
                         ],
                         "nameOffsetX": "middle",
                         "nameOffsetY": "top",
-                        "outOfStation": false,
+                        "open": true,
+                        "construction": false,
                         "scale": 1
                     }
                 }
@@ -4136,88 +4149,6 @@
                 }
             },
             {
-                "key": "misc_node_BHo1Rv2TpL",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 5,
-                    "x": 893.81,
-                    "y": 43.45,
-                    "type": "bjsubway-num-line-badge",
-                    "bjsubway-num-line-badge": {
-                        "num": 9,
-                        "color": [
-                            "other",
-                            "other",
-                            "#3d70cc",
-                            "#fff"
-                        ]
-                    }
-                }
-            },
-            {
-                "key": "stn_-b4GHgdRVL",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": 959,
-                    "y": -5.1,
-                    "type": "bjsubway-basic",
-                    "bjsubway-basic": {
-                        "names": [
-                            "莲花山东",
-                            "Lianhuashan Dong"
-                        ],
-                        "nameOffsetX": "right",
-                        "nameOffsetY": "bottom",
-                        "open": true,
-                        "construction": false,
-                        "scale": 1
-                    }
-                }
-            },
-            {
-                "key": "stn_2wFvTIfuX9",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": 983.01,
-                    "y": -29.11,
-                    "type": "bjsubway-basic",
-                    "bjsubway-basic": {
-                        "names": [
-                            "东湖",
-                            "Donghu"
-                        ],
-                        "nameOffsetX": "right",
-                        "nameOffsetY": "bottom",
-                        "open": true,
-                        "construction": false,
-                        "scale": 1
-                    }
-                }
-            },
-            {
-                "key": "stn_smgEitZuDh",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": 1007.02,
-                    "y": -53.12,
-                    "type": "bjsubway-basic",
-                    "bjsubway-basic": {
-                        "names": [
-                            "龙嘉机场(T3)",
-                            "Longjia Jichang (T3)"
-                        ],
-                        "nameOffsetX": "left",
-                        "nameOffsetY": "top",
-                        "open": true,
-                        "construction": false,
-                        "scale": 1
-                    }
-                }
-            },
-            {
                 "key": "misc_node_Eovg8r4ord",
                 "attributes": {
                     "visible": true,
@@ -4231,53 +4162,6 @@
                 }
             },
             {
-                "key": "misc_node_tkH-gi83di",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 5,
-                    "x": -61.68,
-                    "y": 451.04,
-                    "type": "bjsubway-num-line-badge",
-                    "bjsubway-num-line-badge": {
-                        "num": 9,
-                        "color": [
-                            "other",
-                            "other",
-                            "#3d70cc",
-                            "#fff"
-                        ]
-                    }
-                }
-            },
-            {
-                "key": "misc_node_KkIQju5fkY",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 5,
-                    "x": -16.17,
-                    "y": 456.04,
-                    "type": "text",
-                    "text": {
-                        "content": "轨道交通9号线",
-                        "fontSize": 9,
-                        "lineHeight": 16,
-                        "textAnchor": "start",
-                        "dominantBaseline": "middle",
-                        "language": "zh",
-                        "color": [
-                            "shanghai",
-                            "jsr",
-                            "#000000",
-                            "#fff"
-                        ],
-                        "rotate": 0,
-                        "italic": "normal",
-                        "bold": "normal",
-                        "outline": 0
-                    }
-                }
-            },
-            {
                 "key": "misc_node_FNUTq04dfI",
                 "attributes": {
                     "visible": true,
@@ -4287,150 +4171,6 @@
                     "type": "facilities",
                     "facilities": {
                         "type": "airport_qingdao"
-                    }
-                }
-            },
-            {
-                "key": "stn_0cfZaeAn0d",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": 1043.6,
-                    "y": -65.88,
-                    "type": "bjsubway-basic",
-                    "bjsubway-basic": {
-                        "names": [
-                            "清水河街",
-                            "Qingshuihe Jie"
-                        ],
-                        "nameOffsetX": "middle",
-                        "nameOffsetY": "bottom",
-                        "open": true,
-                        "construction": false,
-                        "scale": 1
-                    }
-                }
-            },
-            {
-                "key": "stn_HM9Z-BDryV",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": 1092.16,
-                    "y": -65.88,
-                    "type": "bjsubway-basic",
-                    "bjsubway-basic": {
-                        "names": [
-                            "金港大街",
-                            "Jingang Dajie"
-                        ],
-                        "nameOffsetX": "middle",
-                        "nameOffsetY": "bottom",
-                        "open": true,
-                        "construction": false,
-                        "scale": 1
-                    }
-                }
-            },
-            {
-                "key": "stn_Y0h5u2W8NQ",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": 1142.17,
-                    "y": -87.93,
-                    "type": "bjsubway-basic",
-                    "bjsubway-basic": {
-                        "names": [
-                            "建兰街",
-                            "Jianlan Jie"
-                        ],
-                        "nameOffsetX": "right",
-                        "nameOffsetY": "bottom",
-                        "open": true,
-                        "construction": false,
-                        "scale": 1
-                    }
-                }
-            },
-            {
-                "key": "stn_BAkMA-e42p",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": 1167.7,
-                    "y": -113.46,
-                    "type": "bjsubway-basic",
-                    "bjsubway-basic": {
-                        "names": [
-                            "九台南站",
-                            "Jiutainan Zhan"
-                        ],
-                        "nameOffsetX": "right",
-                        "nameOffsetY": "middle",
-                        "open": true,
-                        "construction": false,
-                        "scale": 1
-                    }
-                }
-            },
-            {
-                "key": "misc_node_DsFcYcIXUj",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "x": 1216.68,
-                    "y": -114.07,
-                    "type": "facilities",
-                    "facilities": {
-                        "type": "railway_qingdao"
-                    }
-                }
-            },
-            {
-                "key": "misc_node_2kNXv-1Wga",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 5,
-                    "x": 1122.32,
-                    "y": -125.51,
-                    "type": "bjsubway-num-line-badge",
-                    "bjsubway-num-line-badge": {
-                        "num": 9,
-                        "color": [
-                            "other",
-                            "other",
-                            "#3d70cc",
-                            "#fff"
-                        ]
-                    }
-                }
-            },
-            {
-                "key": "misc_node_n6mBhODYPb",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 5,
-                    "x": 48.87,
-                    "y": 456.28,
-                    "type": "text",
-                    "text": {
-                        "content": "9号线暂未开通",
-                        "fontSize": 9,
-                        "lineHeight": 16,
-                        "textAnchor": "start",
-                        "dominantBaseline": "middle",
-                        "language": "zh",
-                        "color": [
-                            "other",
-                            "other",
-                            "#ff2600",
-                            "#fff"
-                        ],
-                        "rotate": 0,
-                        "italic": "normal",
-                        "bold": "bold",
-                        "outline": 0
                     }
                 }
             },
@@ -4464,7 +4204,7 @@
                     "y": 301.82,
                     "type": "text",
                     "text": {
-                        "content": "1号线红石-永春南暂未开通",
+                        "content": "1号线柳家-永春南暂未开通",
                         "fontSize": 9,
                         "lineHeight": 16,
                         "textAnchor": "start",
@@ -4492,7 +4232,7 @@
                     "y": 341.45,
                     "type": "text",
                     "text": {
-                        "content": "3号线天泽大路-文远大路暂未开通",
+                        "content": "",
                         "fontSize": 9,
                         "lineHeight": 16,
                         "textAnchor": "start",
@@ -9021,203 +8761,14 @@
                     "reconcileId": "",
                     "parallelIndex": -1
                 }
-            },
-            {
-                "key": "line_7HWgmojvlm",
-                "source": "stn_UO00jvyvD2",
-                "target": "stn_-b4GHgdRVL",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "type": "diagonal",
-                    "diagonal": {
-                        "startFrom": "from",
-                        "offsetFrom": 0,
-                        "offsetTo": 0,
-                        "roundCornerFactor": 10
-                    },
-                    "style": "single-color",
-                    "single-color": {
-                        "color": [
-                            "other",
-                            "other",
-                            "#3d70cc",
-                            "#fff"
-                        ]
-                    },
-                    "reconcileId": "",
-                    "parallelIndex": -1
-                }
-            },
-            {
-                "key": "line_vg2lHOFbeW",
-                "source": "stn_-b4GHgdRVL",
-                "target": "stn_2wFvTIfuX9",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "type": "diagonal",
-                    "diagonal": {
-                        "startFrom": "from",
-                        "offsetFrom": 0,
-                        "offsetTo": 0,
-                        "roundCornerFactor": 10
-                    },
-                    "style": "single-color",
-                    "single-color": {
-                        "color": [
-                            "other",
-                            "other",
-                            "#3d70cc",
-                            "#fff"
-                        ]
-                    },
-                    "reconcileId": "",
-                    "parallelIndex": -1
-                }
-            },
-            {
-                "key": "line_ig9TTGroOh",
-                "source": "stn_2wFvTIfuX9",
-                "target": "stn_smgEitZuDh",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "type": "diagonal",
-                    "diagonal": {
-                        "startFrom": "to",
-                        "offsetFrom": 0,
-                        "offsetTo": 0,
-                        "roundCornerFactor": 10
-                    },
-                    "style": "single-color",
-                    "single-color": {
-                        "color": [
-                            "other",
-                            "other",
-                            "#3d70cc",
-                            "#fff"
-                        ]
-                    },
-                    "reconcileId": "",
-                    "parallelIndex": -1
-                }
-            },
-            {
-                "key": "line_IgHIu7Dhug",
-                "source": "stn_smgEitZuDh",
-                "target": "stn_0cfZaeAn0d",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "type": "diagonal",
-                    "diagonal": {
-                        "startFrom": "to",
-                        "offsetFrom": 0,
-                        "offsetTo": 0,
-                        "roundCornerFactor": 10
-                    },
-                    "style": "single-color",
-                    "single-color": {
-                        "color": [
-                            "other",
-                            "other",
-                            "#3d70cc",
-                            "#fff"
-                        ]
-                    },
-                    "reconcileId": "",
-                    "parallelIndex": -1
-                }
-            },
-            {
-                "key": "line_rNzRHK_Tgv",
-                "source": "stn_0cfZaeAn0d",
-                "target": "stn_HM9Z-BDryV",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "type": "diagonal",
-                    "diagonal": {
-                        "startFrom": "from",
-                        "offsetFrom": 0,
-                        "offsetTo": 0,
-                        "roundCornerFactor": 10
-                    },
-                    "style": "single-color",
-                    "single-color": {
-                        "color": [
-                            "other",
-                            "other",
-                            "#3d70cc",
-                            "#fff"
-                        ]
-                    },
-                    "reconcileId": "",
-                    "parallelIndex": -1
-                }
-            },
-            {
-                "key": "line_n9Uwha0CGV",
-                "source": "stn_HM9Z-BDryV",
-                "target": "stn_Y0h5u2W8NQ",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "type": "diagonal",
-                    "diagonal": {
-                        "startFrom": "from",
-                        "offsetFrom": 0,
-                        "offsetTo": 0,
-                        "roundCornerFactor": 10
-                    },
-                    "style": "single-color",
-                    "single-color": {
-                        "color": [
-                            "other",
-                            "other",
-                            "#3d70cc",
-                            "#fff"
-                        ]
-                    },
-                    "reconcileId": "",
-                    "parallelIndex": -1
-                }
-            },
-            {
-                "key": "line_gmHfbTP0Ab",
-                "source": "stn_Y0h5u2W8NQ",
-                "target": "stn_BAkMA-e42p",
-                "attributes": {
-                    "visible": true,
-                    "zIndex": 0,
-                    "type": "diagonal",
-                    "diagonal": {
-                        "startFrom": "from",
-                        "offsetFrom": 0,
-                        "offsetTo": 0,
-                        "roundCornerFactor": 10
-                    },
-                    "style": "single-color",
-                    "single-color": {
-                        "color": [
-                            "other",
-                            "other",
-                            "#3d70cc",
-                            "#fff"
-                        ]
-                    },
-                    "reconcileId": "",
-                    "parallelIndex": -1
-                }
             }
         ]
     },
-    "svgViewBoxZoom": 250.8260911869997,
+    "svgViewBoxZoom": 140.8260911869997,
     "svgViewBoxMin": {
-        "x": -643.4154327292478,
-        "y": -799.449535368988
+        "x": -43.78657658387148,
+        "y": -374.90811772653103
     },
-    "version": 81,
+    "version": 85,
     "images": []
 }

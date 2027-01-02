@@ -1,17 +1,1024 @@
 {
-    "svgViewBoxZoom": 118.24124621728885,
-    "svgViewBoxMin": {
-        "x": -2870.944349717229,
-        "y": -996.426585530287
+    "mapEnabled": false,
+    "mapStyle": {
+        "roads": {
+            "path": {
+                "enabled": true,
+                "casingColor": "#dedbd4",
+                "color": "#dedbd4",
+                "widthScale": 1
+            },
+            "local": {
+                "enabled": true,
+                "casingColor": "#cfd39c",
+                "color": "#fbf8d0",
+                "widthScale": 1
+            },
+            "collector": {
+                "enabled": true,
+                "casingColor": "#c8cf86",
+                "color": "#f7fabf",
+                "widthScale": 1
+            },
+            "arterial": {
+                "enabled": true,
+                "casingColor": "#d8ab62",
+                "color": "#f6d19b",
+                "widthScale": 1
+            },
+            "trunk": {
+                "enabled": true,
+                "casingColor": "#d97c60",
+                "color": "#f9b29c",
+                "widthScale": 1
+            },
+            "motorway": {
+                "enabled": true,
+                "casingColor": "#c25c70",
+                "color": "#e892a2",
+                "widthScale": 1
+            }
+        },
+        "rails": {
+            "metro": {
+                "enabled": true,
+                "color": "#4d8fd1",
+                "widthScale": 1
+            },
+            "national": {
+                "enabled": true,
+                "color": "#8f8a83",
+                "widthScale": 1
+            }
+        },
+        "labels": {
+            "enabled": true,
+            "categories": {
+                "place-major": {
+                    "enabled": true,
+                    "color": "#3a342d",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "place-medium": {
+                    "enabled": true,
+                    "color": "#4a443d",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "place-minor": {
+                    "enabled": true,
+                    "color": "#625c54",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "road-arterial": {
+                    "enabled": true,
+                    "color": "#554f48",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "road-collector": {
+                    "enabled": true,
+                    "color": "#68625a",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "building": {
+                    "enabled": true,
+                    "color": "#726c64",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-water": {
+                    "enabled": true,
+                    "color": "#477285",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-park": {
+                    "enabled": true,
+                    "color": "#4f6f45",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-grass": {
+                    "enabled": true,
+                    "color": "#5f744e",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-forest": {
+                    "enabled": true,
+                    "color": "#4f6a43",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-farmland": {
+                    "enabled": true,
+                    "color": "#746d45",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-cemetery": {
+                    "enabled": true,
+                    "color": "#5e6f58",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-residential": {
+                    "enabled": true,
+                    "color": "#625c54",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-commercial": {
+                    "enabled": true,
+                    "color": "#795a5a",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-industrial": {
+                    "enabled": true,
+                    "color": "#675d75",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-education": {
+                    "enabled": true,
+                    "color": "#715f3b",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "area-healthcare": {
+                    "enabled": true,
+                    "color": "#7a5661",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-airport": {
+                    "enabled": true,
+                    "color": "#3d6482",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-rail": {
+                    "enabled": true,
+                    "color": "#3f3a34",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-metro": {
+                    "enabled": true,
+                    "color": "#4d6c88",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-platform": {
+                    "enabled": true,
+                    "color": "#655f58",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                },
+                "transport-entrance": {
+                    "enabled": true,
+                    "color": "#6f8496",
+                    "strokeColor": "#f8f5ef",
+                    "sizeScale": 1
+                }
+            }
+        }
     },
-    "images": [],
     "graph": {
         "options": {
             "type": "directed",
             "multi": true,
             "allowSelfLoops": true
         },
-        "attributes": {},
+        "attributes": {
+            "lineDefinitions": [
+                {
+                    "id": "jbBGOLZQRq",
+                    "edgeIds": [
+                        "line_6HCD4yQ61m",
+                        "line_7iki7rzr39",
+                        "line_8Xxz7R70Zo",
+                        "line_AoB5FDJziM",
+                        "line_CEtq5mJhAS",
+                        "line_DL2p4Qhike",
+                        "line_GGFKqhl2qO",
+                        "line_HBW9lPFKXr",
+                        "line_IwuR2ajwJ0",
+                        "line_J9ZD9qqGiY",
+                        "line_JPfx8Obam_",
+                        "line_KeEup-AjXW",
+                        "line_LGC_tauvjW",
+                        "line_PXEzN2ut0B",
+                        "line_QmOOTMFdED",
+                        "line_Qoa1I6LptJ",
+                        "line_QpLHKPcUuW",
+                        "line_RdArmvUem3",
+                        "line_UO1BnJMYnQ",
+                        "line_VxAWpFBYE8",
+                        "line_XMQmF2ZbNm",
+                        "line_YRcjGG6Z4y",
+                        "line_YxpLdk2hwk",
+                        "line_aQf0N1wESd",
+                        "line_bU5jrma59_",
+                        "line_c-FRagbqht",
+                        "line_gh1ZcFjm0e",
+                        "line_hG4MwSeips",
+                        "line_hqoaTQVhHP",
+                        "line_mXV8FlUiz4",
+                        "line_mzYUEudUTD",
+                        "line_yPIiaWTnZ_"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_YzLH6DS7Fj"
+                },
+                {
+                    "id": "GpztGvXSrJ",
+                    "edgeIds": [
+                        "line_0j62QTH1W2",
+                        "line_28hXj1VGuB",
+                        "line_56pJC708lc",
+                        "line_QUyZNxwFJO",
+                        "line_Z9qeCerVp0",
+                        "line_eIpUHJ7nsU",
+                        "line_eZRmrDg0pu"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_TdZbnL5q3Q"
+                },
+                {
+                    "id": "qi0VlidTB_",
+                    "edgeIds": [
+                        "line_1Pn0gvyVF1",
+                        "line_3Fw3wOqFL-",
+                        "line_4FAfgvAUcW",
+                        "line_4SgXJEFvgM",
+                        "line_6eiJCeOUvB",
+                        "line_8FYYNZgI2n",
+                        "line_BW2IXbPWhj",
+                        "line_BWWvA914bC",
+                        "line_CnmVdGjTla",
+                        "line_Cz5jk-75-s",
+                        "line_D5hlKNDB-0",
+                        "line_DavcsyhLOp",
+                        "line_E6Hv6ncOtT",
+                        "line_EmHkXuuTBf",
+                        "line_Frc27krX5T",
+                        "line_HW7wMarDk6",
+                        "line_IirgHH1gGL",
+                        "line_MBUun5cx0F",
+                        "line_OtzAQJJYMa",
+                        "line_PT7hdeUVOe",
+                        "line_RyqRjh5LoH",
+                        "line_UHdogH-fYv",
+                        "line_UdsO0PM-n_",
+                        "line_W-EOuRu1sJ",
+                        "line_WsLj4hosxN",
+                        "line_ZiZQIuOQAg",
+                        "line_c0ofoyQm8l",
+                        "line_cZq7dFe8E7",
+                        "line_cn3HHg6H6I",
+                        "line_f1ZvgFjOm7",
+                        "line_g_V8Ni_kBx",
+                        "line_iekdW_4sxc",
+                        "line_lUh_aLPsyk",
+                        "line_n3sSPR0bjW",
+                        "line_pAReP_-73Y",
+                        "line_psyGaCykGv",
+                        "line_q7lNlzr-3r",
+                        "line_rN5m_0aISa",
+                        "line_xT-lSLFKX9",
+                        "line_zgaX4FX8Yk"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_22Bx1D9xsc"
+                },
+                {
+                    "id": "Q3Oy5TT89A",
+                    "edgeIds": [
+                        "line_3LCMt3mDbF",
+                        "line_5MGU6D81re",
+                        "line_703jkhHaZm",
+                        "line_8zWcjIGhRe",
+                        "line_BMxABEXczs",
+                        "line_GUj9xQNDyR",
+                        "line_NwxHAJDxsd",
+                        "line_dn7RnLqBHg",
+                        "line_qSzb9oXd2F"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_FPeSmrsWyw"
+                },
+                {
+                    "id": "EBWVZ9K79b",
+                    "edgeIds": [
+                        "line_5f1dcNNGQJ"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": ""
+                },
+                {
+                    "id": "SS_nY7EBgC",
+                    "edgeIds": [
+                        "line_klsk6xCQrp",
+                        "line_nSo7fb676m",
+                        "line_t-fxdhG4sd",
+                        "line_yoEfCy8NAi"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": ""
+                },
+                {
+                    "id": "vUXVVZDJJ1",
+                    "edgeIds": [
+                        "line_4UWBvHRX_p",
+                        "line_AwJ9qeyt_w",
+                        "line_HmX0QB8W2M",
+                        "line_M68KuYtaUI",
+                        "line_OoeEpy6b5z",
+                        "line_P-eX8qs9eX",
+                        "line_RoJfZ0ILIj",
+                        "line__NGEstYQ_Z",
+                        "line_e9o6E16-UK",
+                        "line_kRa_uYAq51",
+                        "line_rEDg1gmnsa",
+                        "line_slZ3I4WpB9",
+                        "line_uWcOW7o-tm",
+                        "line_vlqOYs9h9P",
+                        "line_xCPlr1_OvZ"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": ""
+                },
+                {
+                    "id": "p9rk1ZIu7E",
+                    "edgeIds": [
+                        "line_1hI_GMVNQE",
+                        "line_2ve0oxfyxm",
+                        "line_3CoDAWri-2",
+                        "line_5sClbxnIdr",
+                        "line_5vKCWz8JOJ",
+                        "line_CQ88PeMNg3",
+                        "line_Kfspq1vKMX",
+                        "line_KmUsM1Mz05",
+                        "line_OCs8o8XtJV",
+                        "line_PtQEOo1WXL",
+                        "line_cl-RDlLa_u",
+                        "line_f3k3Pj9MM-",
+                        "line_kysH_6WIcI",
+                        "line_mC8AqwK52l",
+                        "line_q_n08-85Ib",
+                        "line_qivekNHviy"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": ""
+                },
+                {
+                    "id": "6FM7y8rwSB",
+                    "edgeIds": [
+                        "line_6Bvy2V_ykS",
+                        "line_A9blIPOJTd",
+                        "line_As3egv9amv",
+                        "line_asFDPsy35G",
+                        "line_hk6Wk0SPCw",
+                        "line_jUDeFzjaDa"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": ""
+                },
+                {
+                    "id": "XGHEPq0Sz8",
+                    "edgeIds": [
+                        "line_3SS1I71LE3",
+                        "line_73b-Kwg27n",
+                        "line_7vQrVJdlEz",
+                        "line_HBbWVYITw9",
+                        "line_KagaMVao9i",
+                        "line_OCPwkYV5e9",
+                        "line_OyNBC7r3Vm",
+                        "line_bZ-Tec9a33",
+                        "line_pzSsteyD1j",
+                        "line_u82x7VA_Ke",
+                        "line_v46vh_2gdU",
+                        "line_vwvfjBnSqF",
+                        "line_z9WvKWgrZ1"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": ""
+                },
+                {
+                    "id": "hN0UZjszrR",
+                    "edgeIds": [
+                        "line_Kz1Ly-UA39",
+                        "line_LJjyvZWb6g",
+                        "line_ONj-42HEGo",
+                        "line_Og1zpGQ3np",
+                        "line_UtPihxb8Rt",
+                        "line_XscPxxMZJN",
+                        "line_YXu6Eb9wbA",
+                        "line_y6FRyPAI9U"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": ""
+                },
+                {
+                    "id": "HAc9KHxWn4",
+                    "edgeIds": [
+                        "line_1nTj599nCZ",
+                        "line_1zw9GXcje9",
+                        "line_5IfzeE50d9",
+                        "line_7-iUrZlftZ",
+                        "line_FCutddANwy",
+                        "line_GWfhQ4UPrQ",
+                        "line_JLcw-kHdMM",
+                        "line_Uu_IomoZQ5",
+                        "line_YS60rIjV1B",
+                        "line_Zd2w3WFblL",
+                        "line_buBAXGor3_",
+                        "line_dC57u8xCIV",
+                        "line_iNhglWlrSA"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": ""
+                },
+                {
+                    "id": "2Pee-gEk7r",
+                    "edgeIds": [
+                        "line_4UmmBPjqHp",
+                        "line_9LhRBa2l8W",
+                        "line_Nj7pN6LQgM",
+                        "line_RL41ZWubhg",
+                        "line_V_Kimv4InF",
+                        "line_Y3Us4TuQ93"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": ""
+                },
+                {
+                    "id": "-hkVPE2MQa",
+                    "edgeIds": [
+                        "line_-UA46WuUz4",
+                        "line_7eQru8MqmY",
+                        "line_A3by91khmN",
+                        "line_BpA_BW8S39",
+                        "line_CM33XdQj6h",
+                        "line_CtuwKj18gv",
+                        "line_EwKetVGzK4",
+                        "line_GfE5TYINGO",
+                        "line_IbSRvFaz9x",
+                        "line_IeybiVXNkx",
+                        "line_Ij_rzlGSM1",
+                        "line_JkTSpRTlex",
+                        "line_KXdpSyA037",
+                        "line_QRtWhnuV4E",
+                        "line_QSau9_8aD3",
+                        "line_QUbxCxx_O9",
+                        "line_Se6LATkOVK",
+                        "line_UwlwSNuJ-v",
+                        "line_Z75m9YZqUb",
+                        "line_ZNW-rsT4-D",
+                        "line__2eDUufbyp",
+                        "line_a0_dEZ18JA",
+                        "line_aqqFgIKqE_",
+                        "line_e-faGq4vy1",
+                        "line_f97dIwR0kC",
+                        "line_gRRgFCwUiv",
+                        "line_iaaRBcvLE-",
+                        "line_jZjrTJfQuB",
+                        "line_kzKh_zipSZ",
+                        "line_lYYdnzkLpu",
+                        "line_qp9naqT8sV",
+                        "line_s_lWAqKnqy",
+                        "line_yJ5l_xrpuH"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_Nva995HZM3"
+                },
+                {
+                    "id": "-yYC7GBgyn",
+                    "edgeIds": [
+                        "line_-hwi2j9Esi",
+                        "line_0su_Ezq0Ny",
+                        "line_7Fy0XobbBd",
+                        "line_82hF-4q4ps",
+                        "line_D541M0AKKY",
+                        "line_D6N3Z3BPti",
+                        "line_E-EbFsRI4l",
+                        "line_FBJXvpmv4I",
+                        "line_Q7FTmiDnF9",
+                        "line_Skf6tG0OC-",
+                        "line_YNbBrZ7dOZ",
+                        "line_ZFHR33fSVk",
+                        "line_a5LlFYJ21k",
+                        "line_aDbj3W0TqP",
+                        "line_aSLVlTm9os",
+                        "line_akDQj17Bw1",
+                        "line_bcBi4wN6XT",
+                        "line_h5D0ARxkt4",
+                        "line_huZ1ZRdw5z",
+                        "line_hybFGp_bT5",
+                        "line_iaQqyh07pL",
+                        "line_mkkQ3GL5N-",
+                        "line_pFesUt2iYv",
+                        "line_q12WaKsF5z",
+                        "line_qOTsx1AuJB",
+                        "line_rUKylDrlR1",
+                        "line_r_pZj3ZDsG",
+                        "line_sgygA7-ZqC",
+                        "line_tXKbMLBJg8",
+                        "line_toHZNOnPQw",
+                        "line_vb-83xv72J",
+                        "line_wQTTZhBN5h",
+                        "line_yS2knDckqN"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_ELAVLqrHIc"
+                },
+                {
+                    "id": "yFWDHJHc3_",
+                    "edgeIds": [
+                        "line_-3Rlyxv01Z",
+                        "line_0Rw5Ml1SFW",
+                        "line_2ecf9S5Bae",
+                        "line_3k0ygKKgVr",
+                        "line_4PqmPXN_rb",
+                        "line_53DYWLc2aJ",
+                        "line_6tBh526QTG",
+                        "line_9B4MBFhkgy",
+                        "line_9tRdJHJtg5",
+                        "line_BGL8RwKJah",
+                        "line_B_-tTLlYnI",
+                        "line_D2LH2vhibn",
+                        "line_F0uH423phh",
+                        "line_NHSSGrmioV",
+                        "line_Ohs4p8jvA0",
+                        "line_OiI-Wr4sH2",
+                        "line_m_ySDr7oXs",
+                        "line_ofShtF_6L3",
+                        "line_qR0NyM6G6H",
+                        "line_tJ83w_ofcN",
+                        "line_v9rVx3rY48",
+                        "line_vir68qOP9_",
+                        "line_w7Z3Vd80u6"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_UtB8A_OlW5"
+                },
+                {
+                    "id": "AGzzX9AXdC",
+                    "edgeIds": [
+                        "line_5CB-qO9g7P",
+                        "line_6ruEPViShc",
+                        "line_9Tgwv_OoGj",
+                        "line_9bz8aDFNGQ",
+                        "line_LMRinkATD-",
+                        "line_POZpCbYOX_",
+                        "line_UDWOVJgzgf",
+                        "line_VBwAZuTCvb",
+                        "line_VN2dMLwNz0",
+                        "line_cANb_cqADt",
+                        "line_fYAVrYqPrE",
+                        "line_hCxWf7asF-",
+                        "line_hKYaYJzuU-",
+                        "line_kqU5CjAiaJ",
+                        "line_l2_f3WfzEr",
+                        "line_l2eAQVJqbs",
+                        "line_qNcFlk_7v8",
+                        "line_t3yBhusb9l",
+                        "line_t70rozcked",
+                        "line_wHvRPE3t_q"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_NKA8NItSOG"
+                },
+                {
+                    "id": "nmelEyuYK0",
+                    "edgeIds": [
+                        "line_-N-ATiSXGw",
+                        "line_1ZN9Nfazm0",
+                        "line_2IbVZ598Qc",
+                        "line_4CROTjjqrh",
+                        "line_5t91UZXT6w",
+                        "line_7NzE77CUhU",
+                        "line_7sYsV4UBFQ",
+                        "line_ANcvRXbR3Z",
+                        "line_BqtC-WHecw",
+                        "line_CWua_e13J8",
+                        "line_Erd_Ai5qFA",
+                        "line_FmmWm8NVIs",
+                        "line_MtWAii_VmI",
+                        "line_Obm9h6resd",
+                        "line_PWTB_KcDhz",
+                        "line_QCcZPbIYlY",
+                        "line_QNTGgp66Ee",
+                        "line_QdMUwLVpA0",
+                        "line_U8UHe8mmX6",
+                        "line_cge-0EaeNd",
+                        "line_dxVnS6MVTd",
+                        "line_e4wukZWW24",
+                        "line_fDwj5P8Ah0",
+                        "line_fRyn494mT2",
+                        "line_gz5iNiaZyY",
+                        "line_i5vozznnmu",
+                        "line_kAlukm9sZQ",
+                        "line_l68zgJBL6f",
+                        "line_l9Oh6_gA1V",
+                        "line_mioBacxDAB",
+                        "line_ojQRl4TACZ",
+                        "line_pn_ySiMpWw",
+                        "line_z8q42Gnz2K",
+                        "line_zUWmCuJzlU",
+                        "line_zyMffQW7e4"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_7gigfN_uLt"
+                },
+                {
+                    "id": "7zD0knCdZd",
+                    "edgeIds": [
+                        "line_-PvEjUXRSJ",
+                        "line_-pB_QnxtAj",
+                        "line_2if96jShDp",
+                        "line_3Hp59qQsvv",
+                        "line_6FQLrRg2WD",
+                        "line_6_-HGpZ1e5",
+                        "line_8EMIszS7Lc",
+                        "line_A0k2_cd9Kt",
+                        "line_CErYSE0_uV",
+                        "line_CWVSBtJ0Er",
+                        "line_DTjhejWdgD",
+                        "line_EAxjDiay3R",
+                        "line_EFAb-VJ66G",
+                        "line_Ew49MX_KSG",
+                        "line_FGChLZT49M",
+                        "line_J0pu3xHX5u",
+                        "line_Ko5zwa5HQh",
+                        "line_LJBOf0ySYj",
+                        "line_Q_U2jhqkRe",
+                        "line_WR0vSYbSLT",
+                        "line_WcWg9iVk4x",
+                        "line_Y5T_2ecJsv",
+                        "line_Y_JGvchHGS",
+                        "line__eCTfIrCef",
+                        "line_c-u8D23WzO",
+                        "line_h3b8Umg8A8",
+                        "line_jBavWSO2T-",
+                        "line_jMJNQMets4",
+                        "line_mbflBWnbP7",
+                        "line_vU17DhLo-D",
+                        "line_vWwYXFdlx7",
+                        "line_zKn9PI1Gsb"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_gxpM8ReN05"
+                },
+                {
+                    "id": "-WZ4PvAO6d",
+                    "edgeIds": [
+                        "line_9ox8Qw3aDM",
+                        "line_BV9H4RH6ib",
+                        "line_ECE7Jzn6Uc",
+                        "line_JBKHgTijsP",
+                        "line_JDL-nD5MV_",
+                        "line_JP_afoaoAg",
+                        "line_PbNj0trDM0",
+                        "line_RJYMCyLyPU",
+                        "line_btm7OnaN_I",
+                        "line_byJPA7PJLS",
+                        "line_d4wEkTDYKS",
+                        "line_dDhcj15mk8",
+                        "line_gcWMGvxeYE",
+                        "line_nmYxmMyYrO",
+                        "line_rSnTIeFvwr",
+                        "line_rVlwy-WXsA",
+                        "line_t-GZHJ8z4z",
+                        "line_ujIQVBfnqr",
+                        "line_wBa5MMfJv6",
+                        "line_y_usKOXqpQ"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_veOBj9sUpA"
+                },
+                {
+                    "id": "go727BycTF",
+                    "edgeIds": [
+                        "line_-NFFQYFw0I",
+                        "line_4ql5MhacrC",
+                        "line_A_PUXKiPFK",
+                        "line_XgAOOMiSs_",
+                        "line_bVhOVz9GXw",
+                        "line_l5HTBQBkya",
+                        "line_n407c8B0OW",
+                        "line_zOEIFFrgp0"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_G9R1q4fE9L"
+                },
+                {
+                    "id": "MlFm1YYPGB",
+                    "edgeIds": [
+                        "line_Fy5a9Xu6m2",
+                        "line_Mfvx9lyM1J",
+                        "line_PiB7hcdH4I",
+                        "line_R6R-_2MNEu",
+                        "line_S3MwMJo9Vq",
+                        "line_U2vuZYfxkh",
+                        "line__XeK7-n_-e",
+                        "line_doms2XtpyC",
+                        "line_dvrz6Ysjqi",
+                        "line_lSz9NgEVv6",
+                        "line_ofz8rd69IX"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_wEyxP_6B4m"
+                },
+                {
+                    "id": "U9NrJsJpez",
+                    "edgeIds": [
+                        "line_0F0IK0notm",
+                        "line_2k08o88Wi6",
+                        "line_3qswIB3JOn",
+                        "line_57ykDxHowX",
+                        "line_5OS7xJBWy8",
+                        "line_6g4OS_T2VD",
+                        "line_AmXQdKeTxD",
+                        "line_BJRr_n5hr1",
+                        "line_B_klTxzHaO",
+                        "line_Bz1DgDrXuR",
+                        "line_FRbKkD0JLD",
+                        "line_IbMw_tbv2a",
+                        "line_KzAY85eHTM",
+                        "line_LOkcvRfHrs",
+                        "line_MSD8hLoHDu",
+                        "line_NLHMuCRFmz",
+                        "line_O2xFbXQDJr",
+                        "line_PdDRpGc18m",
+                        "line_SqPhEFlknc",
+                        "line_T9SxkvvgFi",
+                        "line_WTKJuhtovq",
+                        "line_XRFrRkDOuW",
+                        "line_Xwe20zx2aF",
+                        "line_Y7ex1jRZUr",
+                        "line_YOaogrq7xT",
+                        "line_au27PldeFs",
+                        "line_b9qy5OGCLG",
+                        "line_ghWTvsE0-D",
+                        "line_guEE3GXnBM",
+                        "line_h1xjy2FVXF",
+                        "line_h_50QUVdK3",
+                        "line_jhKdwL6re2",
+                        "line_nCTbhmMDEb",
+                        "line_qVLqdb3WDr",
+                        "line_qy5jTbEzXv",
+                        "line_shXHuP4eG8",
+                        "line_tOhfDnuSLi",
+                        "line_ufph8eQVf1"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_7lrfczNfWr"
+                },
+                {
+                    "id": "mqIf2TOMlE",
+                    "edgeIds": [
+                        "line_85oIKmmNDI",
+                        "line_9dpoxHazmT",
+                        "line_A8v2_8TPqe",
+                        "line_CaoHjnrsM5",
+                        "line_Hxo5YXrIJm",
+                        "line_LYtoWE3E7n",
+                        "line_VULVg4VpyX",
+                        "line__omkanVgov",
+                        "line_cuP9aPdoXD",
+                        "line_jjLYNoq0Nu",
+                        "line_qni158Ri6H"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_I-RG8JAO_I"
+                },
+                {
+                    "id": "4isft6KsBa",
+                    "edgeIds": [
+                        "line_6Q2YuLw7nC",
+                        "line_A3SQXtbYOK",
+                        "line_GHwzRuuCTl",
+                        "line_HPKLXJBYfb",
+                        "line_R8THehlVlC",
+                        "line_Rv6Lcp-iBY",
+                        "line_UuzvY0jVbM",
+                        "line_k7gaY9LnKR",
+                        "line_o8fX59YBCp",
+                        "line_qOQLSYsGIr",
+                        "line_yVcOJtgOH6"
+                    ],
+                    "name": [
+                        "",
+                        ""
+                    ],
+                    "lineNumber": "",
+                    "openingDate": "",
+                    "operator": "",
+                    "status": "operating",
+                    "notes": "",
+                    "exportStartStationId": "stn_0Dhd_CB688"
+                }
+            ]
+        },
         "nodes": [
             {
                 "key": "stn_puB_4SOjwA",
@@ -5490,8 +6497,8 @@
                 "attributes": {
                     "visible": true,
                     "zIndex": 0,
-                    "x": -1539.68,
-                    "y": -870.39,
+                    "x": -1538.86,
+                    "y": -871.21,
                     "type": "bjsubway-text-line-badge",
                     "bjsubway-text-line-badge": {
                         "names": [
@@ -6345,8 +7352,8 @@
                 "attributes": {
                     "visible": true,
                     "zIndex": 0,
-                    "x": -2219.48,
-                    "y": -1270.93,
+                    "x": -2221.67,
+                    "y": -1645.85,
                     "type": "virtual",
                     "virtual": {}
                 }
@@ -7218,10 +8225,10 @@
                         "nameOffsetY": "bottom",
                         "scale": 1,
                         "color": [
-                            "hangzhou",
-                            "hz3",
-                            "#ffcf23",
-                            "#000"
+                            "suzhou",
+                            "wkt",
+                            "#dddddd",
+                            "#fff"
                         ]
                     }
                 }
@@ -7515,10 +8522,10 @@
                         "nameOffsetY": "middle",
                         "scale": 1,
                         "color": [
-                            "hangzhou",
-                            "hz3",
-                            "#ffcf23",
-                            "#000"
+                            "suzhou",
+                            "wkt",
+                            "#dddddd",
+                            "#fff"
                         ]
                     }
                 }
@@ -8535,8 +9542,8 @@
                 "attributes": {
                     "visible": true,
                     "zIndex": 0,
-                    "x": -2403.05,
-                    "y": -1129.68,
+                    "x": -2391.16,
+                    "y": -1437.79,
                     "type": "suzhourt-num-line-badge",
                     "suzhourt-num-line-badge": {
                         "num": 10,
@@ -9771,8 +10778,8 @@
                 "attributes": {
                     "visible": true,
                     "zIndex": 0,
-                    "x": -2192.18,
-                    "y": -1250.76,
+                    "x": -2194.09,
+                    "y": -1632.96,
                     "type": "text",
                     "text": {
                         "content": "京\n杭\n运\n河",
@@ -9799,8 +10806,8 @@
                 "attributes": {
                     "visible": true,
                     "zIndex": 0,
-                    "x": -2170.05,
-                    "y": -1146.68,
+                    "x": -2171.65,
+                    "y": -1530.13,
                     "type": "text",
                     "text": {
                         "content": "Beijing-Hangzhou Grand Cannal",
@@ -11435,6 +12442,400 @@
                             "hangzhou",
                             "hz6",
                             "#0077cf",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_Ici3P4_Ucc",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2369.22,
+                    "y": -1170.48,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "双陈",
+                            "Shuangchen"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "middle",
+                        "scale": 1,
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_9lp4BMc0Ou",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2369.22,
+                    "y": -1227.37,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "云会",
+                            "Yunhui"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "middle",
+                        "scale": 1,
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_qL3SjdEniC",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2369.22,
+                    "y": -1284.26,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "东山漾",
+                            "Dongshanyang"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "middle",
+                        "scale": 1,
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_QA3E74IR36",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2369.22,
+                    "y": -1341.15,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "仁和",
+                            "Renhe"
+                        ],
+                        "nameOffsetX": "right",
+                        "nameOffsetY": "middle",
+                        "scale": 1,
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_-MNCjsuQdu",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2429.5,
+                    "y": -1401.43,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "启航路",
+                            "Qihang Road"
+                        ],
+                        "nameOffsetX": "middle",
+                        "nameOffsetY": "top",
+                        "scale": 1,
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_XNnh_NSX5U",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2458.71,
+                    "y": -1390.63,
+                    "type": "bjsubway-text-line-badge",
+                    "bjsubway-text-line-badge": {
+                        "names": [
+                            "杭德城际",
+                            "Hangzhou-Deqing Intercity Rail"
+                        ],
+                        "color": [
+                            "hangzhou",
+                            "hangzhoudeqingintercityrail",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_lHB0vYTJtN",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2513.39,
+                    "y": -1401.43,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "八字桥",
+                            "Baziqiao"
+                        ],
+                        "nameOffsetX": "middle",
+                        "nameOffsetY": "top",
+                        "scale": 1,
+                        "color": [
+                            "suzhou",
+                            "wkt",
+                            "#dddddd",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_3233gRQ3Iw",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2597.28,
+                    "y": -1401.43,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "下渚湖",
+                            "Xiazhuhu"
+                        ],
+                        "nameOffsetX": "middle",
+                        "nameOffsetY": "top",
+                        "scale": 1,
+                        "color": [
+                            "suzhou",
+                            "wkt",
+                            "#dddddd",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "misc_node_qJi9POidYW",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2296.84,
+                    "y": -1556.95,
+                    "type": "bjsubway-text-line-badge",
+                    "bjsubway-text-line-badge": {
+                        "names": [
+                            "杭德城际",
+                            "Hangzhou-Deqing Intercity Rail"
+                        ],
+                        "color": [
+                            "hangzhou",
+                            "hangzhoudeqingintercityrail",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_ergP4eI2Sg",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2665.77,
+                    "y": -1469.92,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "舞阳",
+                            "Wuyang"
+                        ],
+                        "nameOffsetX": "left",
+                        "nameOffsetY": "middle",
+                        "scale": 1,
+                        "color": [
+                            "suzhou",
+                            "wkt",
+                            "#dddddd",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_Pug_84mhSu",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2665.77,
+                    "y": -1519.84,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "地信小镇",
+                            "Geography Information Town"
+                        ],
+                        "nameOffsetX": "left",
+                        "nameOffsetY": "middle",
+                        "scale": 1,
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_9J-n3mIFC-",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2665.77,
+                    "y": -1569.76,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "春晖公园",
+                            "Chunhui Park"
+                        ],
+                        "nameOffsetX": "left",
+                        "nameOffsetY": "middle",
+                        "scale": 1,
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_iUIdR1b73c",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2604.31,
+                    "y": -1631.22,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "德清体育中心",
+                            "Deqing Sports Center"
+                        ],
+                        "nameOffsetX": "middle",
+                        "nameOffsetY": "top",
+                        "scale": 1,
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_i7gzDbnibl",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2504.47,
+                    "y": -1631.22,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "狮子山",
+                            "Shizishan"
+                        ],
+                        "nameOffsetX": "middle",
+                        "nameOffsetY": "top",
+                        "scale": 1,
+                        "color": [
+                            "suzhou",
+                            "wkt",
+                            "#dddddd",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_aBcg1_cI-R",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2404.63,
+                    "y": -1631.22,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "浙工大莫干山校区",
+                            "Moganshan Campus Zhejiang\nUniversity of Technology"
+                        ],
+                        "nameOffsetX": "middle",
+                        "nameOffsetY": "bottom",
+                        "scale": 1,
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    }
+                }
+            },
+            {
+                "key": "stn_YIc1w3FJpQ",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "x": -2301.07,
+                    "y": -1566.45,
+                    "type": "hzmetro-basic",
+                    "hzmetro-basic": {
+                        "names": [
+                            "德清高铁站",
+                            "Deqing Railway Station"
+                        ],
+                        "nameOffsetX": "left",
+                        "nameOffsetY": "bottom",
+                        "scale": 1,
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
                             "#fff"
                         ]
                     }
@@ -23617,8 +25018,392 @@
                     "reconcileId": "",
                     "parallelIndex": -1
                 }
+            },
+            {
+                "key": "line_Ca89TjddoV",
+                "source": "stn_I-RG8JAO_I",
+                "target": "stn_Ici3P4_Ucc",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_dB50r4Fpwl",
+                "source": "stn_Ici3P4_Ucc",
+                "target": "stn_9lp4BMc0Ou",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_JPRhug6Cx5",
+                "source": "stn_9lp4BMc0Ou",
+                "target": "stn_qL3SjdEniC",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_z2NHIBVXzB",
+                "source": "stn_qL3SjdEniC",
+                "target": "stn_QA3E74IR36",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_fa2GemaaFJ",
+                "source": "stn_-MNCjsuQdu",
+                "target": "stn_QA3E74IR36",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "perpendicular",
+                    "perpendicular": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 18.33
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_LFjoTRpron",
+                "source": "stn_-MNCjsuQdu",
+                "target": "stn_lHB0vYTJtN",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_Q5Brh8JRHO",
+                "source": "stn_lHB0vYTJtN",
+                "target": "stn_3233gRQ3Iw",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_qeyG2v3WJD",
+                "source": "stn_3233gRQ3Iw",
+                "target": "stn_ergP4eI2Sg",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "perpendicular",
+                    "perpendicular": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 18.33
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_FqgE3SBNbR",
+                "source": "stn_ergP4eI2Sg",
+                "target": "stn_Pug_84mhSu",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_b33QEWZqVq",
+                "source": "stn_Pug_84mhSu",
+                "target": "stn_9J-n3mIFC-",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_AmcyH-k92v",
+                "source": "stn_iUIdR1b73c",
+                "target": "stn_9J-n3mIFC-",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "perpendicular",
+                    "perpendicular": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 18.33
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_FBhimlj0_v",
+                "source": "stn_iUIdR1b73c",
+                "target": "stn_i7gzDbnibl",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_yrk_viARKE",
+                "source": "stn_i7gzDbnibl",
+                "target": "stn_aBcg1_cI-R",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "diagonal",
+                    "diagonal": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 10
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
+            },
+            {
+                "key": "line_3iIn9wirVg",
+                "source": "stn_aBcg1_cI-R",
+                "target": "stn_YIc1w3FJpQ",
+                "attributes": {
+                    "visible": true,
+                    "zIndex": 0,
+                    "type": "perpendicular",
+                    "perpendicular": {
+                        "startFrom": "from",
+                        "offsetFrom": 0,
+                        "offsetTo": 0,
+                        "roundCornerFactor": 18.33
+                    },
+                    "style": "single-color",
+                    "single-color": {
+                        "color": [
+                            "hangzhou",
+                            "hz10",
+                            "#daaa00",
+                            "#fff"
+                        ]
+                    },
+                    "reconcileId": "",
+                    "parallelIndex": -1
+                }
             }
         ]
     },
-    "version": 77
+    "svgViewBoxZoom": 117.23633922959715,
+    "svgViewBoxMin": {
+        "x": -3078.4301993314675,
+        "y": -1786.4696550826086
+    },
+    "version": 87,
+    "images": []
 }
